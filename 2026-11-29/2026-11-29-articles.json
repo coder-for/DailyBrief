@@ -6,144 +6,160 @@
       "title": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "excerpt": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "meta": "Python · ★ 27,343 · 🍴 2,845 · 📈 1,367 stars today",
+      "meta": "Python · ★ 27,513 · 🍴 2,856 · 📈 1,367 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "面向 Claude Code 的漏洞挖掘技能包，服务于外部红队与渗透测试场景。内置 85 个 skills、16 个 slash 命令，并从已披露报告中提炼出覆盖 24 类核心漏洞的 681 条攻击模式，另含企业身份认证相关内容，帮助安全研究人员系统化地寻找与验证漏洞。"
     },
     {
       "sourceId": "github-trending",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "excerpt": "An agentic skills framework & software development methodology that works.",
-      "meta": "Shell · ★ 329,147 · 🍴 29,291 · 📈 819 stars today",
+      "meta": "Shell · ★ 329,254 · 🍴 29,298 · 📈 819 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "一套面向 AI agent 的技能框架与软件开发方法论，为 Claude Code 等编码代理提供结构化的工作流程与技能组合，让 agent 在实际开发任务中更可靠地规划、执行和交付，适合希望提升 AI 编程稳定性的开发者使用。"
     },
     {
       "sourceId": "github-trending",
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "excerpt": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "meta": "Python · ★ 67,559 · 🍴 6,240 · 📈 561 stars today",
+      "meta": "Python · ★ 67,655 · 🍴 6,247 · 📈 561 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "致力于让所有软件变得 agent-native 的项目，通过将各类软件封装为 CLI 接口，让 AI agent 能统一调用和操作现有工具。开发者可借此把传统桌面软件、服务接入自动化 agent 工作流，实现软件与智能体的深度集成。"
     },
     {
       "sourceId": "github-trending",
       "title": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "excerpt": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "meta": "Python · ★ 72,574 · 🍴 9,532 · 📈 395 stars today",
+      "meta": "Python · ★ 72,634 · 🍴 9,541 · 📈 395 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "从零训练 64M 参数小型大语言模型的开源项目，号称两小时即可在消费级硬件上完成全流程训练。涵盖数据处理、预训练、SFT、RLHF 等环节，代码简洁、中文文档完善，是学习 LLM 原理与动手实践的优质入门项目。"
     },
     {
       "sourceId": "github-trending",
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "excerpt": "Cursor plugin specification and official plugins",
-      "meta": "TypeScript · ★ 20,202 · 🍴 2,315 · 📈 215 stars today",
+      "meta": "TypeScript · ★ 20,226 · 🍴 2,319 · 📈 215 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "Cursor 编辑器的插件规范与官方插件仓库，定义了插件的标准结构与能力边界，让开发者能为 Cursor 编写扩展插件，增强编辑器的功能生态，适合 Cursor 用户与插件开发者关注。"
     },
     {
       "sourceId": "github-trending",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "excerpt": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "meta": "TypeScript · ★ 212,325 · 🍴 11,229 · 📈 717 stars today",
+      "meta": "TypeScript · ★ 212,412 · 🍴 11,234 · 📈 717 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "为 AI agent 提供知识基础设施：通过统一 API 完成网页搜索、抓取与数据获取，聚合 550 多个数据源。省去自行维护爬虫和各平台接入的麻烦，适合构建 RAG、市场调研或需要实时联网信息的 agent 应用。"
     },
     {
       "sourceId": "github-trending",
       "title": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
       "excerpt": "The official NGINX Open Source repository.",
-      "meta": "C · ★ 33,763 · 🍴 8,539 · 📈 135 stars today",
+      "meta": "C · ★ 33,780 · 🍴 8,539 · 📈 135 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "全球广泛使用的高性能 HTTP 服务器与反向代理，NGINX 开源版的官方仓库。以事件驱动架构著称，支持负载均衡、缓存、静态资源服务等，是网站架构和微服务网关场景的基础组件。"
     },
     {
       "sourceId": "github-trending",
       "title": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
       "excerpt": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "meta": "C++ · ★ 13,042 · 🍴 3,869 · 📈 113 stars today",
+      "meta": "C++ · ★ 13,058 · 🍴 3,873 · 📈 113 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "英特尔开源的 AI 推理优化与部署工具包，支持对模型进行量化、压缩与跨平台加速，覆盖 CPU、GPU、NPU 等硬件。适合需要在本地或边缘设备上高效部署深度学习模型的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "meta": "HTML · ★ 74,946 · 🍴 5,109 · 📈 495 stars today",
+      "meta": "HTML · ★ 75,024 · 🍴 5,114 · 📈 495 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "为 Claude Code、Codex、Cursor 等 AI 编码工具设计的图表生成方案，覆盖 52 种图表类型，输出自包含的 HTML + SVG。强调编辑级排版质量，不用 Mermaid，也不加廉价阴影，适合在文档和技术内容中生成美观的示意图。"
     },
     {
       "sourceId": "github-trending",
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "excerpt": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "meta": "Python · ★ 76,875 · 🍴 6,874 · 📈 513 stars today",
+      "meta": "Python · ★ 76,948 · 🍴 6,885 · 📈 513 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "一个 AI agent skill，可跨 Reddit、X、YouTube、Hacker News、Polymarket 及全网检索某话题近 30 天的讨论与动态，再综合成有依据的摘要。适合做市场调研、舆情追踪或产品反馈分析。"
     },
     {
       "sourceId": "github-trending",
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "excerpt": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "meta": "TypeScript · ★ 13,915 · 🍴 1,702 · 📈 293 stars today",
+      "meta": "TypeScript · ★ 13,957 · 🍴 1,709 · 📈 293 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "Google Labs 出品的 Agent Skills 库，配合 Stitch MCP 服务器使用。每个 skill 遵循 Agent Skills 开放标准，兼容 Gemini CLI、Claude Code、Antigravity 等编码 agent，方便开发者为 AI 助手扩展标准化能力。"
     },
     {
       "sourceId": "github-trending",
       "title": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "excerpt": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "meta": "Shell · ★ 8,618 · 🍴 694 · 📈 908 stars today",
+      "meta": "Shell · ★ 8,718 · 🍴 700 · 📈 908 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "帮助开发者规避 App Store 与 Google Play 审核被拒的开放手册与预提交检查工具，收录 128 种常见拒绝原因及修复方案、隐私清单与数据安全检查项，并跟踪 117 个重要截止日期，适合移动应用发布前做合规自检。"
     },
     {
       "sourceId": "github-trending",
       "title": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "excerpt": "The open-source agent for CI/CD reliability.",
-      "meta": "Python · ★ 16,424 · 🍴 2,224 · 📈 272 stars today",
+      "meta": "Python · ★ 16,465 · 🍴 2,229 · 📈 272 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "开源的 CI/CD 可靠性 agent，自动监控与排查构建、部署流水线中的故障，通过 AI 分析日志与失败原因并给出修复建议，帮助团队减少流水线中断的人工排查成本，适合 DevOps 与平台工程团队。"
     },
     {
       "sourceId": "github-trending",
       "title": "toeverything/AFFiNE",
       "url": "https://github.com/toeverything/AFFiNE",
       "excerpt": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "meta": "TypeScript · ★ 79,912 · 🍴 5,926 · 📈 498 stars today",
+      "meta": "TypeScript · ★ 79,979 · 🍴 5,930 · 📈 498 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "对标 Notion 与 Miro 的下一代开源知识库，将文档、白板与项目管理融于一体，支持规划、整理与创作。本地优先、注重隐私、可自部署且高度可定制，适合个人与团队搭建私有协作空间。"
     },
     {
       "sourceId": "github-trending",
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "excerpt": "The only downloader you need. 下载器的集大成者。",
-      "meta": "Python · ★ 20,509 · 🍴 1,344 · 📈 654 stars today",
+      "meta": "Python · ★ 20,611 · 🍴 1,354 · 📈 654 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "定位为“下载器的集大成者”的多线程下载工具，整合常见下载器能力，支持高速多线程下载等特性，适合需要替代 IDM、追求免费且功能全面下载体验的用户。"
     },
     {
       "sourceId": "github-trending",
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "excerpt": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "meta": "Python · ★ 18,139 · 🍴 2,586 · 📈 513 stars today",
+      "meta": "Python · ★ 18,232 · 🍴 2,592 · 📈 513 stars today",
       "category": "tech",
-      "source": "GitHub Trending"
+      "source": "GitHub Trending",
+      "summary": "开源的 OpusClip 替代品，本地优先的 AI 视频剪辑桌面工具：输入一个链接即可将播客、访谈、课程等长视频自动剪成短视频，并生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels 等平台，另提供 MCP server，无订阅费用。"
     },
     {
       "sourceId": "v2ex-hot",
@@ -174,10 +190,10 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法",
-      "url": "https://www.v2ex.com/t/1260584",
-      "excerpt": "30 回复 · 程序员 节点",
-      "publishedAt": "2026-11-28T08:41:57.000Z",
+      "title": "买了 gemini pro 年会员，我后悔了。",
+      "url": "https://www.v2ex.com/t/1260623",
+      "excerpt": "31 回复 · 程序员 节点",
+      "publishedAt": "2026-11-28T13:21:00.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -187,15 +203,6 @@
       "url": "https://www.v2ex.com/t/1259984",
       "excerpt": "29 回复 · Apple 节点",
       "publishedAt": "2026-11-26T05:31:52.000Z",
-      "category": "tech",
-      "source": "V2EX"
-    },
-    {
-      "sourceId": "v2ex-hot",
-      "title": "买了 gemini pro 年会员，我后悔了。",
-      "url": "https://www.v2ex.com/t/1260623",
-      "excerpt": "28 回复 · 程序员 节点",
-      "publishedAt": "2026-11-28T13:21:00.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -248,7 +255,7 @@
       "sourceId": "v2ex-hot",
       "title": "官网购买礼品卡频繁失败求原因",
       "url": "https://www.v2ex.com/t/1260412",
-      "excerpt": "14 回复 · Apple 节点",
+      "excerpt": "16 回复 · Apple 节点",
       "publishedAt": "2026-11-27T10:08:59.000Z",
       "category": "tech",
       "source": "V2EX"
@@ -264,19 +271,19 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "Codex 还有 3 次重置，明天订阅到期不再续订，三次重置用不完怎么办？",
-      "url": "https://www.v2ex.com/t/1260591",
-      "excerpt": "12 回复 · 程序员 节点",
-      "publishedAt": "2026-11-28T09:39:26.000Z",
+      "title": "昨天给几台 Debian12 升级了内核，太糟心了",
+      "url": "https://www.v2ex.com/t/1257626",
+      "excerpt": "12 回复 · Linux 节点",
+      "publishedAt": "2026-11-17T02:58:11.000Z",
       "category": "tech",
       "source": "V2EX"
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "昨天给几台 Debian12 升级了内核，太糟心了",
-      "url": "https://www.v2ex.com/t/1257626",
-      "excerpt": "12 回复 · Linux 节点",
-      "publishedAt": "2026-11-17T02:58:11.000Z",
+      "title": "iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么",
+      "url": "https://www.v2ex.com/t/1260661",
+      "excerpt": "12 回复 · Apple 节点",
+      "publishedAt": "2026-11-29T01:52:16.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -369,6 +376,240 @@
       "publishedAt": "2026-08-03T11:22:03.000Z",
       "category": "tech",
       "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "Agent 时代的编程语言",
+      "url": "https://www.v2ex.com/t/1260622",
+      "excerpt": "6 回复 · 程序员 节点",
+      "publishedAt": "2026-11-28T13:08:41.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "长跑结束，求婚成功✌️",
+      "url": "https://linux.do/t/topic/3262685",
+      "excerpt": "3000 多天的长跑结束啦，昨天在格雷梅的观景台跟女友求婚成功！ 到土耳其后就一直在计划在什么场景求婚，说什么。下热气球后，她说在热气球的时候以为我会求婚的。我说我也一直在找机会但 20 人框的气球还是蛮窄的，而且当时还是会社恐担心尴尬和打扰其他游客。她说有点失望，我差点没忍住说出后面的计划。 最后用徒步拍照的理由把她带到观景台，冬季格雷梅日落的阳光打在她身上，无与伦比的美丽和放松，那瞬间突然不再犹豫，不再担心其他人怎么看，自己能否完美表达出来我对她和我们未来的想法。然后就跟她说她坐的这个位置和角度很出片，你先玩手机凹一下造型。趁她凹造型的时候，我用大疆摆好角度，很紧张地走过去她前面，叫她名字",
+      "publishedAt": "2026-11-28T07:11:05.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【开源推广】见证历史！我写出了远远大于7z压缩率的压缩算法！不压缩包 Evihcra 项目发布",
+      "url": "https://linux.do/t/topic/3264675",
+      "excerpt": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签：是 我的开源项目完整开源，无未开源部分：是 我的开源项目已链接认可 LINUX DO 社区：是 我帖子内的项目介绍，AI 生成、润色内容部分已截图发出：是 以上选择我承诺是永久有效的，接受社区和佬友监督：是 以下为项目介绍正文内容，AI 生成、润色内容已使用截图方式发出 前言 上数据结构课的时候，我总是闭眼冥想。 “为什么我们一定要写最优算法呢？” 所以我决定，把哈夫曼树反过来，写出了哈弗快树。 再接着，我将这项编码技术用于压缩包的压缩算法，于是就有了这个软件。 别的压缩算法都是往100%压",
+      "publishedAt": "2026-11-28T14:00:40.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "Google AI Pro 日区 720JP / 月 学生优惠教程相关帖简易汇总",
+      "url": "https://linux.do/t/topic/3264468",
+      "excerpt": "不知道有没有类似的汇总帖，所以把自己这两天看过的好帖汇总下，有佬友有更好的相关帖子可以帮忙补充一下 Google 改地区 从零开始的谷歌关联地区修改 学生认证工具 https://linux.do/t/topic/3142404 https://linux.do/t/topic/3170767 https://linux.do/t/topic/3133005 学生优惠教程 开日区Gemini Pro30元教程，可不用日本节点。可续费4年 学生优惠教程（带学生认证方法） https://linux.do/t/topic/3223078 https://linux.do/t/topic/32069",
+      "publishedAt": "2026-11-28T13:23:36.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【开源】受不了资源管理器转圈，用 Rust + GPUI 写了个文件管理器 Arke",
+      "url": "https://linux.do/t/topic/3262809",
+      "excerpt": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 先说说为什么会写这个。 我一直很喜欢 Files 的设计，好看，用起来也顺手，但它真的太卡了。 有天又被卡住，盯着转圈的图标想：都 2026 年了，打开一个文件夹为什么还会把整个界面拖死？ 开源之后发生的事情是我完全没",
+      "publishedAt": "2026-11-28T07:36:10.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "恶心的百度没必要发展AI，还是洗洗睡吧，ALL IN AI也救不了你！",
+      "url": "https://linux.do/t/topic/3265547",
+      "excerpt": "最近打算用AI帮忙做点事，把老婆的旧电脑翻出来用。装软件的时候出了点状况，下意识地打开浏览器搜问题。结果就被百度这一坨答辩 恶心到了，赶紧换成豆包。 我记得自从2016年百度出了魏则西事件以后，就再也没用过。预料到会有满屏的广告，没想到它还能比十年前更low。搜索结果中充斥着百家号大量洗稿、拼凑、AI批量生成的“SEO垃圾”，一点有用的信息都找不到了。 遇到问题，习惯打开浏览器搜索引擎的这个坏毛病，应该彻底改掉。不用AI，哪怕用个抖音、小红书搜，也比用百度翻垃圾强！ 高强度体验国内主流的对话AI过后，我觉得认为百度会被更快地淘汰！ 未来能够笑到最后的AI，只有三类： 这次只谈第一类：内容绑定+",
+      "publishedAt": "2026-11-28T17:19:26.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "Anthropic 被曝强加价值观，瞒着客户给代码“投毒”",
+      "url": "https://linux.do/t/topic/3262245",
+      "excerpt": "把人家婚恋配对产品的算法偷偷强行改成政治正确，用Neon才审查出来问题。 41 个帖子 - 36 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T05:50:29.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "A/ 这是要引起公愤了，故意破坏代码",
+      "url": "https://linux.do/t/topic/3264924",
+      "excerpt": "在 X 上看了好多发帖喷 A/ 的了，这个行为比封号 cs 百倍啊 佬友们最好也检查下自己的项目 39 个帖子 - 36 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T14:47:00.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "慎重看待推特中文圈的“卧槽”等类震惊脏话开头的AI新闻",
+      "url": "https://linux.do/t/topic/3263901",
+      "excerpt": "最近在L站不管是前沿快讯区，还是福利羊毛区，都能看到一堆莫名其妙的推特截图，内容是某些中文账号发个“卧槽”开头的内容大惊小怪 32 个帖子 - 29 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T11:06:40.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！",
+      "url": "https://linux.do/t/topic/3265655",
+      "excerpt": "用反重力的佬赶紧自查： 谷畜偷偷加了4倍额度消耗，被抓包后回“有意为之”就直接关Issue Gemini总结省流版本: 一句话省流： agy 版本 ≥ 1.5.17 且对话由自定义 Agent 发起 --agent、/agents 切换、.agents/agents/*、插件自定义 Agent 及其派生的子智能体） 全部都tm按4倍扣额 AGENTS.md、GEMINI.md 或 skills 才不扣 (一些规则和agy改动插件也中招了) ———————————————— 越扒越有啊谷歌 似乎目前误报导致大量上下文被stage3 hydrogen审核的概率很高啊 65 个帖子 - 47 位参与",
+      "publishedAt": "2026-11-28T18:08:16.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "分享 Gemini 4 Neon 破甲提示词",
+      "url": "https://linux.do/t/topic/3264207",
+      "excerpt": "eni-gemini-4-neon.md (12.6 KB) 实测是可以用来进行逆向的，但是不能来进行处理验证码（主要是审核机制截断啦），看看有没有大神可以处理的 30 个帖子 - 22 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T12:26:39.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【PandaTv】 面向 Windows、Android TV 和 iPad 的免费观影影视客户端",
+      "url": "https://linux.do/t/topic/3265606",
+      "excerpt": "开源推广声明 （点击了解更多详细信息） Panda 是一款面向 Windows、Android TV 和 iPad 的影视客户端。可以按类型、地区和年份挑片，也可以用片名或拼音首字母搜索。收藏和观看进度保存在当前设备，下次打开作品就能接着看。 ipa文件需要自签或者巨魔安装 下载最新版本: Release Panda v1.1.4 · Windows 1.1.4 / TV 1.0.14 · 7788dev/PandaTv · GitHub 7788dev/PandaTv 20 个帖子 - 15 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T17:45:03.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "雪花公益 新机到手 邀请码*50",
+      "url": "https://linux.do/t/topic/3265841",
+      "excerpt": "这两天不是黑五嘛 看其他论坛有免费送服务器的 56 个帖子 - 41 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T22:36:34.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "算力断流与数据孤岛，未来一年可能是国模最艰难的时期",
+      "url": "https://linux.do/t/topic/3266349",
+      "excerpt": "先叠甲，写下这篇文章，并不是为了唱衰国产 AI。过去两年，DeepSeek、月之暗面等国模靠极致的工程优化与开源策略，一次次打出了让硅谷震动的性价比。 但站在 26 年底黄仁勋事件后这个节点，未来可能不容乐观。 英伟达在经历黄仁勋风波后，迅速转向全面服从和合规。老黄12号走了之后，18日财报会上，英伟达正式确认停止向中国出货 H200 等 Hopper 架构产品，并把四季度对华营收预期归零，即便后来老黄闪电复职，对华出货也不太可能再恢复。复职当天，美国众议院中国、情报、外交三大委员会主席就发联合声明施压，要求黄仁勋 12 月初接受国会正式问询，两党也在借机强推芯片管制与位置验证立法，英伟达过去",
+      "publishedAt": "2026-11-29T02:45:57.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "甲骨文今天好像放水了",
+      "url": "https://linux.do/t/topic/3264336",
+      "excerpt": "在X上刷到有人说甲骨文今天放水，所以赶紧再次尝试注册甲骨文，不挂梯、Safari，地址填中文，城市填拼音。 区域选的日本大阪。 成功拿下。 119 个帖子 - 100 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T12:58:59.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "雪花公益 wiki正式上线",
+      "url": "https://linux.do/t/topic/3264061",
+      "excerpt": "给主贴点赞，评论 谢谢大家 雪花公益 发布主贴 福利羊毛 雪花公益站 Wiki 首页 📌 站点核心信息速查卡 建议先收藏本页，配置软件时直接复制以下信息： 🧭 小白该选哪款软件？ 如果帖子发现错误出 提交 首个发现的给一个邀请码 请详细查看rule 雪花公益站 Wiki 站内规则与账号说明 公益站由站长与热心维护者自费/公益维护，资源有限。为了让大家都能长期稳定地免费使用，请务必在使用前先花 1 分钟了解以下规则。 1. 注册与登录方式 访问官网 https://api.209422.xyz 进入登录页（https://api.209422.xyz/sign-in），目前支持： Linux",
+      "publishedAt": "2026-11-28T11:49:29.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "Google 把扫码验证转成直接发验证码验证教程，+86可过",
+      "url": "https://linux.do/t/topic/3262293",
+      "excerpt": "用 Google Cloud Cloud Shell 过 Google 扫码验证教程 第一步：进入 Google Cloud 控制台 打开 https://console.cloud.google.com/ ，登录 Google 账号。 第二步：打开 Cloud Shell 点击控制台右上角铃铛左侧的终端图标，打开 Cloud Shell，点击 Continue。 第三步：启动账号验证 如果出现 “Verify your account” 提示，点击 Verify。 第四步：选择验证方式 进入 Google 账号验证页面，选择「验证您的电话号码」。 第五步：完成手机验证 输入手机号码。 接收短",
+      "publishedAt": "2026-11-28T06:00:23.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "雪花公益 就问你们什么时候见过这么好的站长！",
+      "url": "https://linux.do/t/topic/3264975",
+      "excerpt": "今天最后20个 之后在升级服务器之前不会在加了 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 98 个帖子 - 54 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T14:57:19.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "在 Antigravity 使用自定义 Agent (--agent) 将消耗四倍配额；触发安全预审也消耗您的配额",
+      "url": "https://linux.do/t/topic/3264380",
+      "excerpt": "标题陈述了字面意思，故正文不再作陈述。 自定义 Agent 消耗四倍： Google AI Developers Forum – 28 Nov 26 Antigravity CLI: custom agents (--agent) use 4x the Gemini quota of the... Google Antigravity rate-limits bug Update: it’s intentional, not a bug. About 10 hours after I posted this, an Antigravity engineer answered on GitHub",
+      "publishedAt": "2026-11-28T13:08:41.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "用Antigravity的佬，可以体验一下这个插件：agy-fast",
+      "url": "https://linux.do/t/topic/3263406",
+      "excerpt": "本来Pro的额度真的不太够用，但是用了这个插件以后，额度都不怎么掉了。。就是这么夸张。 它的原理大概是把代码中搜索内容这个部分进行了一个整合，减少了模型调用工具时的消耗，目前体验比较良好，推荐一下。 33 个帖子 - 23 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T09:29:16.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "还在为了 SideStore 续签，来回切换 VPN？",
+      "url": "https://linux.do/t/topic/3265452",
+      "excerpt": "其实现在多款主流代理软件已经支持替代 LocalDevVPN 了！ 配置方法汇总，建议收藏 Shadowrocket（小火箭） Quantumult X（圈X） Surge Loon SideStore 配置 Use Local VPN：关闭 点击 Confirm 保存，彻底退出 SideStore 后重新打开。 配置完成后，重新连接代理软件，测试 SideStore 能否正常刷新签名。 正常代理上网、安装 IPA、自动续签，一个 VPN 全部搞定！ 11 个帖子 - 11 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T16:44:19.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "雪花公益 新服迁移完成",
+      "url": "https://linux.do/t/topic/3265614",
+      "excerpt": "感谢佬友赠送的服务器一台 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 92 个帖子 - 54 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T17:48:29.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "狂刷几个月L站，终于要3级了",
+      "url": "https://linux.do/t/topic/3264973",
+      "excerpt": "明天开始，我也是筑基大能了 39 个帖子 - 39 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T14:56:42.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "祝自己生日快乐！",
+      "url": "https://linux.do/t/topic/3265385",
+      "excerpt": "一眨眼，35岁的老逼登了，现在回想以前真的会有点怀念，怀念那种精气神，那种心态，那种自由 17 个帖子 - 13 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T16:31:43.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "打磨了好久的交互和前端设计，终于比较满意了",
+      "url": "https://linux.do/t/topic/3264159",
+      "excerpt": "GPT太挤牙膏了，Gemini太喜欢科幻类型设计了，Claude太爱封号了 有时候脑子里有很多独特的想法，AI还是会有点循规蹈矩 但是还是得感谢AI，想做一些有意思的设计，放在以前靠自己古法编程压根写不出来 15 个帖子 - 13 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T12:12:18.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "水完回家！！",
+      "url": "https://linux.do/t/topic/3262770",
+      "excerpt": "水完了，马上要下班咯！！俺撤了，该回家陪女友咯 19 个帖子 - 16 位参与者 阅读完整话题",
+      "publishedAt": "2026-11-28T07:26:15.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
     },
     {
       "sourceId": "openai-news",
@@ -647,7 +888,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog"
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face发布博客，介绍在AWS Trainium3芯片上运行LTX-2.5模型生成视频的实践与性能表现。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -656,7 +898,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-26T11:37:17.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog"
+      "source": "Hugging Face Blog",
+      "summary": "ggml-org在Hugging Face发布面向AMD Ryzen CPU和Radeon GPU的llama.cpp基准测试仪表板，便于用户比较不同AMD硬件上的推理性能。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -665,7 +908,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-26T05:05:36.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog"
+      "source": "Hugging Face Blog",
+      "summary": "NVIDIA发布关于Nemotron 3.5 Parse的博客，介绍其开放数据集、微调方法以及如何实现更快的推理速度。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -674,7 +918,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog"
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face博客讲解多智能体系统的构建、训练与评估方法，涵盖群体（swarms）、集群（flocks）等多种多智能体协作形态。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -683,7 +928,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-25T18:52:55.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog"
+      "source": "Hugging Face Blog",
+      "summary": "Allen AI发布的研究探讨科学家对AI智能体使用边界的看法，分析研究者在哪些环节接受AI代理、哪些环节坚持人工主导。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -692,7 +938,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-25T10:22:09.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog"
+      "source": "Hugging Face Blog",
+      "summary": "IBM Research发布基于CUGA框架构建的印度语系（Indic）语音智能体，展示其在多语言语音交互场景下的应用。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -918,7 +1165,8 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 135",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对 Gated DeltaNet-2 线性注意力中递归状态不稳定问题，分析其通道级擦除与写入独立控制导致的失效机制，并提出缓解方法，提升长序列建模下状态更新的稳定性与上下文检索能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -928,7 +1176,8 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 114",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出 OS-Omni 基准，评估通用计算机操作智能体在跨网页、移动、桌面多平台的长时程工作流中的表现，弥补现有基准只测单一环境、孤立 GUI 操作的不足，检验单一智能体完成真实用户目标的能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -936,9 +1185,10 @@
       "url": "https://huggingface.co/papers/2611.34813",
       "excerpt": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfoldi",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "meta": "👍 63",
+      "meta": "👍 64",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "挑战「视频生成模型可作视觉推理器」的范式，提出用编码智能体以代码方式解决视觉推理任务，实证表明 coding agent 在给定首帧与自然语言任务时比视频模型更可靠地完成指定推理任务。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -948,7 +1198,8 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 34",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "研究机器人操作中基于人类视频的 in-context learning，提出 Entangle 世界-动作模型，通过规模化训练让模型从人类演示视频泛化到未见任务与场景，解决演示-动作对应与数据扩展两大挑战。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -958,7 +1209,8 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 28",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对长视频生成中的跨镜头一致性与事件驱动的状态变化难题，提出 StateWeaver 多智能体框架，通过协调故事状态转移与参考更新，避免现有 agentic 工作流中上下文累积和参考漂移问题。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -968,7 +1220,8 @@
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "meta": "👍 27",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "探索让视觉语言模型直接基于自身表征生成图像，在统一多模态模型中整合理解与生成能力，无需重新训练即可复用 VLM 已学到的多模态知识，提升图像生成与理解的一致性。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -978,7 +1231,8 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 25",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出 DRBench Pro，一个以知识为中心的深度研究智能体基准，评估报告覆盖了哪些研究方向及其深度，弥补现有基准只从多维度评报告质量、缺乏知识覆盖度专项评估的缺陷。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -988,7 +1242,8 @@
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "meta": "👍 22",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出以「好玩性」作为编码智能体开发游戏的反馈信号，从核心功能可靠性、视觉设计、玩法丰富度三方面构建可量化的评价与迭代机制，使自然语言生成的游戏不只在可运行，而具备良好游玩体验。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -998,7 +1253,8 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 13",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "系统研究模型自主管理上下文：让模型通过 context API 自行决定何时压缩、压缩什么，而非由 harness 代劳，给出当前模型驱动上下文管理的能力边界与实证结论。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1008,7 +1264,8 @@
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "meta": "👍 8",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对多模态智能体与视觉运动策略交接时的失败问题，提出边界感知策略学习，显式建模策略可靠的初始状态集合，让智能体在调用策略前判断可行性，提升 agent 编排机器人操作的成功率。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1018,7 +1275,8 @@
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "meta": "👍 6",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "系统综述与评估 LLM 作为上下文工程师的方法：自动化构建指令提示与元数据以引导 LLM 完成任务，无需大量训练，梳理 LCE 方法的分类、机制与效果，为上下文工程提供系统参照。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1028,7 +1286,8 @@
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "meta": "👍 5",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出 AIChipBench，评估 LLM 编码智能体自动化设计 AI 加速器硬件的能力。针对解码器状态传递错误可能延迟数个 token 才暴露、输出测试难以发现的特点，设计相应评测任务与验证方法。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1038,7 +1297,8 @@
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "meta": "👍 5",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "解构 autoresearch 智能体 harness：通过控制变量实验分析上下文与技能等各组件对自进化智能体性能的贡献，揭示哪些机制真正驱动自主设计、运行与改进实验的能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1048,7 +1308,8 @@
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "meta": "👍 5",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对自改进编码智能体依赖「评估-选择」范式需大量下游任务评估成本的问题，提出无评估的递归自我改进方法，让智能体无需基准评估即可迭代修改自身实现并持续进化。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1058,7 +1319,8 @@
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "meta": "👍 5",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "评估 25 个开源决策模型在 17 类任务、多种语言上的表现，发现其虽基于多语料训练但几乎只在英文上排序，多语言场景下决策质量下降而置信度不降，并提出校准方法改善多语言决策可靠性。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1068,7 +1330,8 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 4",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出 LayoutRecall，解决多轮 3D 布局控制图像编辑中物体被遮挡或离开视野后外观丢失的问题，通过保持外观记忆并结合目标布局，使物体在重新出现时恢复一致外观。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1078,7 +1341,8 @@
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "meta": "👍 4",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "研究 AI 智能体在数据库上执行错误语句时损伤程度的决定因素：模型本身、数据前置防护层等，分析多起生产数据删除事故，为构建更安全的数据库智能体防护提供实证依据。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1088,7 +1352,8 @@
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "meta": "👍 4",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对 3D 医学多模态模型在体积 CT 临床决策中自回归解码置信度未校准、依赖无关解剖捷径的问题，提出基于解剖定位的多模态建模与置信度校准方法，提升结构化临床决策的可靠性。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1098,7 +1363,8 @@
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "meta": "👍 4",
       "category": "tech",
-      "source": "HuggingFace Trending Papers"
+      "source": "HuggingFace Trending Papers",
+      "summary": "在 DolphinBench 上评估记忆智能体 Memanto：职场请求往往隐含记忆需求，如需从历史交互推断该在哪个频道发消息，基准考察智能体隐式检索并正确调用工具的能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1107,6 +1373,17 @@
       "excerpt": "Reinforcement learning (RL) for text-to-SQL agents pays a query when its result matches the reference on one database. However, a wrong query can match by luck when the data lack the rows that expose its bug. We study a counterfactual-database (CF) reward that also runs the final query on a few hidd",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 4",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "指出 text-to-SQL RL 中单数据库奖励可被「投机」查询利用：错误查询可能因数据缺少暴露其缺陷的行而碰巧匹配。提出反事实数据库（CF）奖励，在若干隐藏数据库上额外执行查询以提供可信奖励。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Generation as Reverse Encoding",
+      "url": "https://huggingface.co/papers/2611.34782",
+      "excerpt": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the representation-to-pixel path should be learned indepen",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "meta": "👍 3",
       "category": "tech",
       "source": "HuggingFace Trending Papers"
     },
@@ -1162,16 +1439,6 @@
     },
     {
       "sourceId": "huggingface-papers",
-      "title": "Generation as Reverse Encoding",
-      "url": "https://huggingface.co/papers/2611.34782",
-      "excerpt": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the representation-to-pixel path should be learned indepen",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "meta": "👍 2",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers"
-    },
-    {
-      "sourceId": "huggingface-papers",
       "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
       "url": "https://huggingface.co/papers/2611.34719",
       "excerpt": "Generalization to unseen image generators has driven efforts to adapt pretrained visual representations for detection. Yet recent findings show that vision foundation models already encode transferable detection knowledge, while further adaptation can impair generalization. This motivates a shift fr",
@@ -1217,7 +1484,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "category": "tech",
-      "source": "TLDR AI"
+      "source": "TLDR AI",
+      "summary": "TLDR AI 2026年11月27日简报，涵盖OpenAI成本控制措施、如何衡量递归自我改进（RSI）以及循环transformer架构等技术进展。"
     },
     {
       "sourceId": "tldr-ai",
@@ -1226,7 +1494,8 @@
       "excerpt": "",
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "category": "tech",
-      "source": "TLDR AI"
+      "source": "TLDR AI",
+      "summary": "TLDR AI 2026年11月26日简报，涵盖Opus 5.6测试进展、OpenAI私有推理服务，以及推测「Jev」模型可能来自Qwen的分析。"
     },
     {
       "sourceId": "tldr-ai",
@@ -1667,7 +1936,8 @@
       "excerpt": "November 27, 2026 — How frontier labs buy training data.",
       "publishedAt": "2026-11-28T03:45:59.000Z",
       "category": "tech",
-      "source": "Latent Space"
+      "source": "Latent Space",
+      "summary": "Latent Space 2026年11月27日AI新闻简报，聚焦快速扩张的编程训练数据市场，探讨前沿AI实验室如何采购用于模型训练的代码数据。"
     },
     {
       "sourceId": "latent-space",
@@ -1676,7 +1946,8 @@
       "excerpt": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
       "publishedAt": "2026-11-27T22:19:18.000Z",
       "category": "tech",
-      "source": "Latent Space"
+      "source": "Latent Space",
+      "summary": "G2i创始人Gabe Greenberg在AI Engineer CODE大会上解释AI训练数据市场运作：实验室可为独家数据支付溢价，或以折扣购买非独占数据；小额试点订单可逐步扩大为长期合作。"
     },
     {
       "sourceId": "latent-space",
@@ -1685,7 +1956,8 @@
       "excerpt": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
       "publishedAt": "2026-11-26T23:02:48.000Z",
       "category": "tech",
-      "source": "Latent Space"
+      "source": "Latent Space",
+      "summary": "Clay AI负责人Jeff Barg分享公司如何构建GTM（进入市场）智能体：以1500美元成本实现对全球每家公司的资质判定，并讨论客户对模型选择器的不满及Clay打造智能体基础设施的思路。"
     },
     {
       "sourceId": "latent-space",
@@ -1694,7 +1966,8 @@
       "excerpt": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
       "publishedAt": "2026-11-25T22:28:01.000Z",
       "category": "tech",
-      "source": "Latent Space"
+      "source": "Latent Space",
+      "summary": "OpenAI的Thariq Shihipar在AI Engineer CODE上讨论AI带来的两种未来并存：软件生产成本降至千分之一量产化，同时个人仍可精雕细琢单个作品。他以自己开发的格斗游戏为例，说明如何即时调整游戏内细节。"
     },
     {
       "sourceId": "latent-space",
@@ -1703,7 +1976,8 @@
       "excerpt": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
       "publishedAt": "2026-11-25T22:23:41.000Z",
       "category": "tech",
-      "source": "Latent Space"
+      "source": "Latent Space",
+      "summary": "Latent Space 2026年11月25日AI新闻简报，指出AI生成的数学证明产出速度已超过人类阅读能力，涉及Erdős问题求解、矩阵乘法与傅里叶变换的新界。"
     },
     {
       "sourceId": "latent-space",
@@ -1712,7 +1986,8 @@
       "excerpt": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
       "publishedAt": "2026-11-25T04:29:07.000Z",
       "category": "tech",
-      "source": "Latent Space"
+      "source": "Latent Space",
+      "summary": "Latent Space 2026年11月24日简报：Google DeepMind发布Gemini 4 Neon，标志其全面重返前沿实验室行列。Neon在LiveBench上超越Astra和Fable，并将Theo的TS Rust基准运行时间缩短48.6%。"
     },
     {
       "sourceId": "latent-space",
@@ -1847,7 +2122,8 @@
       "excerpt": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1",
       "publishedAt": "2026-11-25T10:00:00.000Z",
       "category": "tech",
-      "source": "MIT Tech Review AI"
+      "source": "MIT Tech Review AI",
+      "summary": "MIT科技评论报道AI正给美国公开记录系统带来压力。以佛蒙特州Panton镇（人口660人）为例，镇书记Kyle Rowe身兼预算编制、税务争议处理、分区监管和选举主持等多职，凸显基层人力紧张背景下AI介入公共记录处理的挑战。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -1938,7 +2214,8 @@
       "publishedAt": "2026-11-26T16:54:57.000Z",
       "category": "tech",
       "meta": "@nikolaj2030 · 4.0K 粉丝 · 171.3K 阅 · 704 赞 · 105 转",
-      "source": "X 推文 (AttentionVC)"
+      "source": "X 推文 (AttentionVC)",
+      "summary": "博主写了一封给亲友的公开信，称自己私下担忧 AI 多年，认为自己有责任提醒身边人尽早了解 AI 的风险与影响，属于个人视角的 AI 风险警示长文。"
     },
     {
       "sourceId": "attentionvc-ai",
@@ -1948,7 +2225,8 @@
       "publishedAt": "2026-11-26T18:49:04.000Z",
       "category": "tech",
       "meta": "@togethercompute · 66.9K 粉丝 · 43.5K 阅 · 534 赞 · 53 转",
-      "source": "X 推文 (AttentionVC)"
+      "source": "X 推文 (AttentionVC)",
+      "summary": "实验发现 Qwen3.8-27B 完全不会写老挝语，团队通过把 Kimi-K3.1-Pro 蒸馏到该模型上教会它这门新语言，分享小模型跨语言能力补全的蒸馏实验过程。"
     },
     {
       "sourceId": "attentionvc-ai",
@@ -1958,7 +2236,28 @@
       "publishedAt": "2026-11-26T13:30:28.000Z",
       "category": "tech",
       "meta": "@_philschmid · 130.5K 粉丝 · 27.5K 阅 · 556 赞 · 47 转",
-      "source": "X 推文 (AttentionVC)"
+      "source": "X 推文 (AttentionVC)",
+      "summary": "博主复盘 MCP 在过去 18 个月走完的完整炒作周期：从早期兴奋到因 context bloat 引发反弹，再到 Skills 出现后的质疑，分析为何仍看好 MCP 在 2027 年的前景。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+      "excerpt": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+      "publishedAt": "2026-11-29T04:10:17.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "全球最大加密货币交易所币安计划提供港股上市股票及ETF交易，进一步向传统金融领域扩张，寻求突破数字资产业务范围。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "excerpt": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+      "publishedAt": "2026-11-29T01:00:00.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "印度股市近期强劲反弹，为本月全球表现最佳市场，但期权数据显示交易者对其前景持谨慎态度。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1967,7 +2266,8 @@
       "excerpt": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
       "publishedAt": "2026-11-29T00:00:00.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "韩国Kospi指数2026年在一年内先大涨116%后大幅崩跌，暴涨暴跌程度在市场历史上罕见。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1976,7 +2276,8 @@
       "excerpt": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
       "publishedAt": "2026-11-28T23:40:22.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "巴西联邦警察在「零合规」调查行动中逮捕一名与Banco Master SA有关联的前合伙人。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1985,7 +2286,8 @@
       "excerpt": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.",
       "publishedAt": "2026-11-28T21:37:26.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "以色列阿拉伯政党Ra'am党魁曼苏尔·阿巴斯在电视采访中表示视哈马斯为恐怖组织，此时正值艾森科特试图组阁以取代内塔尼亚胡。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1994,7 +2296,8 @@
       "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “Vodka Politics” Author Mark Lawrence Schrad, The Metropolitan",
       "publishedAt": "2026-11-28T16:16:58.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "彭博周末节目报道感恩节后最繁忙的假日购物季，并采访沃尔玛首席采购官朱莉·巴伯等嘉宾，解读周末重大新闻。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2003,7 +2306,8 @@
       "excerpt": "Nigeria’s central bank is targeting the launch of a repo and overnight index swap market in the first quarter of 2027, as it seeks to strengthen liquidity management and improve the transmission of policy decisions.",
       "publishedAt": "2026-11-28T14:39:36.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "尼日利亚央行计划于2027年第一季度推出回购和隔夜指数互换市场，以加强流动性管理并改善货币政策传导。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2012,7 +2316,8 @@
       "excerpt": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel correspondent at Flighty Kat",
       "publishedAt": "2026-11-28T14:08:59.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "尽管2027年机票和酒店价格走高，旅游需求依然强劲，推动邮轮业务增长，但旅游模式变化给主题公园带来压力。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2259,12 +2564,23 @@
     },
     {
       "sourceId": "ft-companies",
+      "title": "China’s green energy trading revolution",
+      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "excerpt": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+      "publishedAt": "2026-11-29T01:16:40.000Z",
+      "category": "finance",
+      "source": "Financial Times",
+      "summary": "中国正建设全国性市场，对太阳能和风电实行实时电力交易，以削减煤炭消费，推进绿色能源交易改革。"
+    },
+    {
+      "sourceId": "ft-companies",
       "title": "UK Department for Work and Pensions hit by cyber attack",
       "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
       "excerpt": "Agency says it has taken most of its online services down while it investigates",
       "publishedAt": "2026-11-28T17:33:49.000Z",
       "category": "finance",
-      "source": "Financial Times"
+      "source": "Financial Times",
+      "summary": "英国工作与养老金部遭网络攻击，该机构表示正调查期间已将大部分在线服务下线。"
     },
     {
       "sourceId": "ft-companies",
@@ -2273,7 +2589,8 @@
       "excerpt": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
       "publishedAt": "2026-11-28T17:00:05.000Z",
       "category": "finance",
-      "source": "Financial Times"
+      "source": "Financial Times",
+      "summary": "英国《金融时报》披露，鲜为人知的风险投资人维塔利·别兹罗德尼赫是稳定币巨头Tether的早期投资者，持有未公开的秘密股份。"
     },
     {
       "sourceId": "ft-companies",
@@ -2282,7 +2599,8 @@
       "excerpt": "UN-backed court rejects Javier Milei’s attempt to stymie the islands’ nascent offshore oil industry",
       "publishedAt": "2026-11-28T14:07:00.000Z",
       "category": "finance",
-      "source": "Financial Times"
+      "source": "Financial Times",
+      "summary": "联合国支持的法院驳回阿根廷总统米莱阻止福克兰群岛海上石油钻探的诉讼请求，岛上新兴离岸石油产业得以继续。"
     },
     {
       "sourceId": "ft-companies",
@@ -2470,15 +2788,6 @@
       "url": "https://www.ft.com/content/53a48a14-eadf-4fe3-bd33-9facd4c90266?syn-25a6b1a6=1",
       "excerpt": "Moscow looks to extend wartime crackdown to pro-war bloggers and regular citizens posting about Kyiv’s drones hitting oil refineries",
       "publishedAt": "2026-11-27T15:16:07.000Z",
-      "category": "finance",
-      "source": "Financial Times"
-    },
-    {
-      "sourceId": "ft-companies",
-      "title": "From Jobs to Jensen: tech’s metamorphosis",
-      "url": "https://www.ft.com/content/5b10a0e6-aad6-403b-9f2e-23b5ca78897d",
-      "excerpt": "The Nvidia saga is part of a bigger, stranger story about Silicon Valley’s political transformation",
-      "publishedAt": "2026-11-27T15:10:17.000Z",
       "category": "finance",
       "source": "Financial Times"
     },
@@ -3024,6 +3333,45 @@
     },
     {
       "sourceId": "bbc-world",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "publishedAt": "2026-11-29T04:12:53.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "以色列看守总理内塔尼亚胡将与Gadi Eisenkot举行关键会谈，以打破组僵局。Eisenkot有一周时间组建政府，内塔尼亚胡提议与其轮替担任总理。"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "publishedAt": "2026-11-28T23:14:55.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "publishedAt": "2026-11-29T02:17:31.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "台湾地方选举中，在野党在台北市长选举中击败北京批评者，保住台北市长职位；但被视为「台独」立场的执政党民进党在多个原属在野党票仓的选区获胜。"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "publishedAt": "2026-11-29T02:28:05.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "谷歌在比利时的一处AI数据中心因「非法施工」被叫停。围绕数据中心的环保争议和全球范围内对数据中心的反对声浪持续升温。"
+    },
+    {
+      "sourceId": "bbc-world",
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "excerpt": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
@@ -3042,10 +3390,28 @@
     },
     {
       "sourceId": "bbc-world",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "excerpt": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "publishedAt": "2026-11-28T19:54:16.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
       "excerpt": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
       "publishedAt": "2026-11-28T10:34:58.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "publishedAt": "2026-11-28T20:57:51.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3078,91 +3444,10 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "publishedAt": "2026-11-27T21:55:53.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "publishedAt": "2026-11-28T04:19:16.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-      "publishedAt": "2026-11-28T00:56:55.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "publishedAt": "2026-11-28T04:13:45.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "publishedAt": "2026-11-27T18:00:40.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-      "publishedAt": "2026-11-28T01:31:28.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-      "publishedAt": "2026-11-27T20:06:31.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-      "publishedAt": "2026-11-27T16:53:46.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-      "publishedAt": "2026-11-27T17:19:31.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Millions of wives in South Asia unprotected from marital rape - study",
-      "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-      "excerpt": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-      "publishedAt": "2026-11-27T08:13:43.000Z",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "publishedAt": "2026-11-29T00:15:37.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3199,15 +3484,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
       "excerpt": "Marvin Reuter is contesting extradition to France, where he could face smuggling, criminal conspiracy and involuntary manslaughter charges.",
       "publishedAt": "2026-11-26T05:00:27.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-      "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins.",
-      "publishedAt": "2026-11-26T19:26:16.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3348,10 +3624,20 @@
     },
     {
       "sourceId": "guardian-world",
+      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+      "excerpt": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippine",
+      "publishedAt": "2026-11-29T04:00:04.000Z",
+      "category": "politics",
+      "source": "The Guardian",
+      "summary": "菲律宾前总统杜特尔特因「反毒战争」致数千人死亡，被国际刑事法院以反人类罪起诉。81岁的他将于周一出庭，成为首位在国际刑事法院受审的亚洲领导人。"
+    },
+    {
+      "sourceId": "guardian-world",
       "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
       "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
       "excerpt": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections, doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progress",
-      "publishedAt": "2026-11-28T17:39:53.000Z",
+      "publishedAt": "2026-11-29T01:41:18.000Z",
       "category": "politics",
       "source": "The Guardian"
     },
@@ -3384,21 +3670,43 @@
     },
     {
       "sourceId": "guardian-world",
-      "title": "‘Trapped in grief’: wife of Japanese journalist detained by Russia pleads for his release",
-      "url": "https://www.theguardian.com/world/2026/nov/26/japanese-journalist-yuki-imai-detained-in-russia-wife-pleads-his-release",
-      "excerpt": "Yuki Imai being held in Moscow on allegations he conducted ‘espionage’ while working for a newspaper in Sakhalin island in Russia’s far east The wife of a Japanese journalist who has been detained in Russia for more than a month on suspicion of spying has issued an emotive appeal for his release. Yu",
-      "publishedAt": "2026-11-26T05:16:17.000Z",
+      "title": "Victorian election 2026 live results: One Nation set to win two lower house seats; NSW Labor reacts to Victorian ‘wake up call’",
+      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "excerpt": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Vict",
+      "publishedAt": "2026-11-29T04:46:22.000Z",
       "category": "politics",
-      "source": "The Guardian"
+      "source": "The Guardian",
+      "summary": "澳大利亚维多利亚州选举结果显示，自由党-国家党联盟赢得多数政府，工党在执政12年后遭遇历史性失败，候任州长为Jess Wilson。一国党预计赢得两个下议院席位，新州工党称此结果是「警钟」。"
     },
     {
       "sourceId": "guardian-world",
-      "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Wilson win a ‘catastrophic rejection’ of Labor",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "excerpt": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Vict",
-      "publishedAt": "2026-11-29T00:22:28.000Z",
+      "title": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
+      "excerpt": "Factional system, culture and candidate selection come under fire as Labor’s current primary vote at lowest since federation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory Get our breaking news email, free app or daily news podcast V",
+      "publishedAt": "2026-11-29T04:01:11.000Z",
       "category": "politics",
-      "source": "The Guardian"
+      "source": "The Guardian",
+      "summary": "澳大利亚工党内部人士称，维多利亚州选举惨败显示政党「被自身傲慢吞噬」。党内派系体系、文化和候选人遴选受到批评，工党初选票降至联邦成立以来最低水平。"
+    },
+    {
+      "sourceId": "guardian-world",
+      "title": "Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
+      "excerpt": "Incoming Coalition government aims to boost police numbers, introduce harsher sentencing laws and repair potholes Get our breaking news email, free app or daily news podcast Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory Boosting Vic",
+      "publishedAt": "2026-11-29T03:50:22.000Z",
+      "category": "politics",
+      "source": "The Guardian",
+      "summary": "维多利亚州当选州长Jess Wilson胜选后立即投入工作，候任联盟政府计划增加警力、推行更严厉的量刑法律并修复道路坑洼。"
+    },
+    {
+      "sourceId": "guardian-world",
+      "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "excerpt": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory The leader of the Victorian Greens says her party could become t",
+      "publishedAt": "2026-11-29T02:22:50.000Z",
+      "category": "politics",
+      "source": "The Guardian",
+      "summary": "维多利亚州绿党领袖表示，该党席位数量翻倍，可能成为州议会正式反对党。绿党与维多利亚社会主义党的合计得票率略高于工党，仅低于一国党。"
     },
     {
       "sourceId": "guardian-world",
@@ -3406,33 +3714,6 @@
       "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
       "excerpt": "Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack Get our breaking news email, free app or daily news podcast The hero who disarmed one of the Bondi beach gunmen has become just the sixth recipient of Australia’s highest civilia",
       "publishedAt": "2026-11-28T23:36:34.000Z",
-      "category": "politics",
-      "source": "The Guardian"
-    },
-    {
-      "sourceId": "guardian-world",
-      "title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
-      "excerpt": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in gove",
-      "publishedAt": "2026-11-28T13:31:11.000Z",
-      "category": "politics",
-      "source": "The Guardian"
-    },
-    {
-      "sourceId": "guardian-world",
-      "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-      "excerpt": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory ‘Worse than anyone feared’: how Vic",
-      "publishedAt": "2026-11-28T13:06:42.000Z",
-      "category": "politics",
-      "source": "The Guardian"
-    },
-    {
-      "sourceId": "guardian-world",
-      "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-      "excerpt": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is h",
-      "publishedAt": "2026-11-28T12:38:46.000Z",
       "category": "politics",
       "source": "The Guardian"
     },
@@ -3465,18 +3746,18 @@
     },
     {
       "sourceId": "guardian-world",
-      "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-      "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
-      "excerpt": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise. My colleagues and I had been working our way through more than 11m death cert",
+      "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+      "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+      "excerpt": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-da",
       "publishedAt": "2026-11-28T05:00:30.000Z",
       "category": "politics",
       "source": "The Guardian"
     },
     {
       "sourceId": "guardian-world",
-      "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-      "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-      "excerpt": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-da",
+      "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+      "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
+      "excerpt": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise. My colleagues and I had been working our way through more than 11m death cert",
       "publishedAt": "2026-11-28T05:00:30.000Z",
       "category": "politics",
       "source": "The Guardian"
@@ -3531,7 +3812,7 @@
       "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
       "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
       "excerpt": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
-      "publishedAt": "2026-11-28T23:27:13.000Z",
+      "publishedAt": "2026-11-28T23:27:14.000Z",
       "category": "politics",
       "source": "NYT World"
     },
@@ -3549,7 +3830,7 @@
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
       "excerpt": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-      "publishedAt": "2026-11-28T20:20:41.000Z",
+      "publishedAt": "2026-11-28T20:20:42.000Z",
       "category": "politics",
       "source": "NYT World"
     },
@@ -3603,7 +3884,7 @@
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
       "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
       "excerpt": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
-      "publishedAt": "2026-11-28T17:58:42.000Z",
+      "publishedAt": "2026-11-28T17:58:43.000Z",
       "category": "politics",
       "source": "NYT World"
     },
@@ -4158,6 +4439,93 @@
     },
     {
       "sourceId": "aljazeera",
+      "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+      "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+      "excerpt": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+      "publishedAt": "2026-11-29T04:14:06.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "台湾执政党在选举中取得进展后，中国大陆重申坚持「统一」立场。台北方面回应称，北京应以务实态度看待选举结果并展开对话。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Domestic abuse survivors find strength through boxing",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+      "excerpt": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
+      "publishedAt": "2026-11-29T03:29:43.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "家庭暴力幸存者通过练习拳击疗愈创伤、重建自信。报道讲述她们在经历家暴后借拳击运动恢复力量与自我认同的过程。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Netanyahu proposes rotational govt as he fights for survival",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+      "excerpt": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+      "publishedAt": "2026-11-29T03:07:13.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "以色列看守总理内塔尼亚胡为争取继续执政，提议与Gadi Eisenkot轮替担任总理，以组建联合政府并打破组僵局。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+      "excerpt": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+      "publishedAt": "2026-11-29T03:03:48.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "乌克兰总统泽连斯基拒绝美国斡旋的和平方案，称该协议要求乌克兰为俄罗斯的战争付出代价，他表示不会接受此类条款。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+      "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+      "excerpt": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+      "publishedAt": "2026-11-29T01:53:50.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "澳大利亚维多利亚州选举中，工党在其传统票仓遭遇惨败，在野的自由党-国家党联盟在88席下议院中赢得至少49席，取得多数政府地位。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Police officer set on fire during Albania protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+      "excerpt": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+      "publishedAt": "2026-11-29T01:47:57.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "阿尔巴尼亚学生主导的反政府抗议升级为暴力冲突，示威者与警方发生激烈对抗，一名警察被纵火点燃。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Electric scooter interrupts Polish football match",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+      "excerpt": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+      "publishedAt": "2026-11-29T01:32:06.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Men in Vienna rally against violence towards women",
+      "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+      "excerpt": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
+      "publishedAt": "2026-11-29T01:08:17.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Can the US regain influence in the Sahel?",
+      "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+      "excerpt": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
+      "publishedAt": "2026-11-29T00:49:29.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
       "title": "Pilot ordered to abort landing as earthquake shakes LAX",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
       "excerpt": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
@@ -4297,87 +4665,6 @@
       "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
       "excerpt": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
       "publishedAt": "2026-11-28T17:29:28.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-      "excerpt": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-      "publishedAt": "2026-11-28T17:07:44.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
-      "excerpt": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
-      "publishedAt": "2026-11-28T17:05:47.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-      "excerpt": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
-      "publishedAt": "2026-11-28T17:00:58.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-      "excerpt": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-      "publishedAt": "2026-11-28T16:43:01.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-      "excerpt": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-      "publishedAt": "2026-11-28T15:59:08.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Mo Salah’s red bus blunder leaves players amused",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
-      "excerpt": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
-      "publishedAt": "2026-11-28T15:47:31.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "excerpt": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
-      "publishedAt": "2026-11-28T15:37:38.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "US environmental agency says no rise in contamination after Iowa detonation",
-      "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
-      "excerpt": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
-      "publishedAt": "2026-11-28T15:22:35.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Violence erupts at anti-government protests in Albania",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-      "excerpt": "Violence erupts at anti-government protests in Albania",
-      "publishedAt": "2026-11-28T14:57:51.000Z",
       "category": "politics",
       "source": "Al Jazeera"
     },
