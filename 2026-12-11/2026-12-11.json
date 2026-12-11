@@ -6,7 +6,7 @@
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "source": "GitHub Trending",
-      "summary": "让 AI 在聊天中干活的机器人框架：支持 Workflow、Agent 与知识库编排，内置插件系统，可接入 Telegram、微信、企业微信、飞书、钉钉、QQ、Discord 等主流平台，并对接 ChatGPT 等大模型，适合搭建客服、社群助手等对话型 AI 应用。",
+      "summary": "面向多平台聊天场景的 AI 机器人框架，可在 Discord、Slack、Telegram、QQ、微信、飞书、钉钉等十余个即时通讯平台部署 AI Agent。支持 Workflow 编排、知识库接入与插件系统，让 AI 直接在对话里干活，适合搭建客服、社群助手类机器人。",
       "importance": 5
     },
     {
@@ -20,44 +20,44 @@
       "title": "Investing in San Francisco",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI News",
-      "summary": "OpenAI 宣布向 Housing Accelerator Fund 提供最高1亿美元贷款，帮助旧金山陷入停滞的住房项目重新开工。",
+      "summary": "OpenAI 宣布向 Housing Accelerator Fund 提供最高 1 亿美元贷款，目标是帮助旧金山陷入停滞的住房项目启动动工。",
       "importance": 5
     },
     {
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "source": "DeepMind Blog",
-      "summary": "Google DeepMind 发布面向真实世界音频的转写技术，强调准确性与稳健性，可应对嘈杂、复杂场景下的语音识别需求。",
+      "summary": "Google DeepMind 发布面向真实世界音频的语音转录技术，强调其在嘈杂、复杂实际场景中兼顾准确性与稳健性，提升语音识别的实用性。",
       "importance": 5
     },
     {
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face Blog",
-      "summary": "NVIDIA 在 Hugging Face 发文，介绍 Nemotron 系列模型背后的开放训练数据。",
+      "summary": "Hugging Face 发布博客，介绍 NVIDIA Nemotron 系列模型背后的开放训练数据，说明数据集的构成、来源与构建流程等细节。",
       "importance": 5
     }
   ],
   "finance_briefs": [
     {
-      "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+      "title": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
       "source": "Bloomberg Markets",
-      "summary": "美国通胀顽固，强化了市场对美联储进一步加息的预期。金价在录得9月以来最大单日跌幅后企稳，利率前景的不确定性继续令贵金属承压。",
+      "summary": "澳大利亚Ingenia Communities Group股价创逾17年最大单日跌幅，因Avid Property Group Holdings撤回潜在收购要约，这是第二家放弃收购的公司。",
       "importance": 5
     },
     {
-      "title": "Burnham orders Nandy to revisit funding options for BBC as backlash grows",
-      "url": "https://www.ft.com/content/d73f3409-d1f0-4a12-83b3-91aa9b489863?syn-25a6b1a6=1",
+      "title": "Nscale board considers selling off flagship West Virginia site",
+      "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "summary": "英国首相伯纳姆在反弹声浪渐大之际，责令大臣南迪重新研究BBC的融资方案；首相仍计划在圣诞节前发布关于这家公共广播机构未来走向的白皮书。",
+      "summary": "Nscale董事会考虑出售其位于西弗吉尼亚州、占地2250英亩的旗舰数据中心园区，作为公司在财务不确定性下筹集资金的备选方案之一。",
       "importance": 5
     },
     {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "summary": "随着消费者希望留存包装或在社交媒体上展示，商品包装设计日益精致，包装正逐渐成为收藏品，商家也投入更多设计资源迎合这一趋势。",
       "importance": 5
     },
     {
@@ -68,10 +68,10 @@
       "importance": 5
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 11",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+      "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
       "source": "Bloomberg Markets",
-      "summary": "尽管中东针对油轮的袭击不断升级，但市场对供应充裕的预期占据主导，油价本周料录得周线跌幅，宽松的供需前景持续压制油市表现。",
+      "summary": "韩国LS集团计划下月在越南工厂开始生产用于战斗机和导弹的稀土金属，并优先供应美国；华盛顿正寻求在中国之外保障关键材料供应。",
       "importance": 5
     }
   ],
@@ -80,61 +80,61 @@
       "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "summary": "以色列前军方总参谋长加迪·埃森科特赢得议会信任投票，取代任职时间最长的总理内塔尼亚胡，并誓言「改变国家路线」。",
       "importance": 5
     },
     {
       "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "source": "The Guardian",
-      "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’",
+      "summary": "以色列议会信任投票后，加迪·埃森科特宣誓就任总理，终结内塔尼亚胡任期，美国、法国、英国、欧盟和乌克兰等领导人表示祝贺。",
       "importance": 5
     },
     {
-      "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+      "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
       "source": "NYT World",
-      "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "summary": "据其妻子称，旅美地震学家陈有林（音译）在特朗普与习近平会晤前于中国受到秘密审判，支持者敦促特朗普下周会晤时要求中方放人。",
       "importance": 5
     }
   ],
   "editor_note": "",
   "keywords": [],
   "trading": {
-    "market_overview": "本轮技术读数呈现明显的风险规避特征。美股方面，SPY单日-2.93%、5日-4.83%，价格703.50位于SMA20(727.88)下方并触发MACD死叉，QQQ、MSFT同步走弱，NVDA更录得5日-16.6%并出现SMA50/200死叉；VIX单日+26.53%至26.23、5日+42.09%，与指数下行破位相互印证。加密市场方面，加密总市值24小时-7.62%至1.73万亿美元、恐慌贪婪指数仅5（极度恐慌），BTC报46813.70、RSI14降至30.1，BTC/ETH/SOL均处SMA50下穿SMA200的空头排列，仅ETH出现MACD金叉的修复迹象。中概方面，BABA距52周高点-52.9%、仍居SMA200(116.24)下方，而PDD、JD、腾讯近5日分别+2.5%、+4.27%、+2.22%，JD与腾讯录得MACD金叉，结构分化。商品外汇方面，黄金5日-2.23%、居SMA200(4355.59)下方，WTI原油RSI14为38.7偏弱；美元指数DXY则RSI超买(73.3)、逼近52周高点，10Y美债收益率4.93触发MACD死叉。整体技术面偏防御。",
+    "market_overview": "隔夜风险资产普跌：美股方面，SPY 单日 -2.93%、RSI14 降至 35.7 且触发 MACD 死叉，QQQ -3.23%，NVDA 五日累计 -16.6% 并出现 SMA50 下穿 SMA200 死叉、接近 52 周低，VIX 单日飙升 26.53% 至 26.23、呈多头排列，10Y 美债收益率 4.93% 跌破 SMA20 并现 MACD 死叉，避险与波动率抬升信号同步出现。加密板块跌幅更深：BTC 单日 -6.46%、较 52 周高回撤 51.8%、RSI14 仅 30.5，恐慌贪婪指数录得 5（极度恐慌），加密总市值 1.74T 美元（24h -7.65%）、BTC 主导率 54.2%，ETH、SOL 同处均线空头排列。中概股相对抗跌：腾讯 +0.52%、京东五日 +4.27%、PDD 站稳 SMA20 上方，唯阿里巴巴仍处空头排列。商品外汇方面，黄金 -3.19% 跌破 SMA20，WTI 回落至均线之下，而美元指数 DXY 逆势走强、RSI14 达 73.3 超买并逼近 52 周高。整体技术面呈「美元强、风险资产普跌、波动率抬升」的防御格局。",
     "watchlist": [
       {
         "symbol": "NVDA",
         "display_name": "英伟达 (NVDA)",
         "stance": "偏下行",
-        "rationale": "英伟达报125.57，单日-5.46%、5日-16.6%，距52周高点-48.4%；SMA50下穿SMA200死叉并呈空头排列，价格深居SMA20(147.64)、SMA50(186.90)与SMA200(200.52)下方，MACD(-15.19)死叉绿柱，RSI14仅31，下行动量显著。"
+        "rationale": "RSI14 仅 31，五日累计 -16.6%、较 52 周高回撤 48.4%；SMA50 下穿 SMA200 形成死叉，股价 125.57 全面低于 SMA20/50/200（147.64/186.90/200.52）呈空头排列；MACD（-15.19）低于信号线（-14.77）且绿柱未收敛，叠加接近 52 周低信号，下行趋势指标密集共振。"
       },
       {
-        "symbol": "DX-Y.NYB",
-        "display_name": "美元指数 (DX-Y.NYB)",
-        "stance": "偏上行",
-        "rationale": "美元指数报105.70，站上SMA20(104.23)、SMA50(102.91)与SMA200(100.48)呈多头排列，MACD(0.7056)位于信号线(0.6667)上方金叉延续，RSI14达73.3进入超买区，距52周高点仅-0.06%；指标全面偏多，但超买提示短线回吐风险。"
+        "symbol": "BTC-USD",
+        "display_name": "比特币 (BTC-USD)",
+        "stance": "偏下行",
+        "rationale": "现价 47164.74，单日 -6.46%，较 52 周高回撤 51.8%；RSI14 = 30.5 逼近超卖区，价格深度低于 SMA20/50/200（55004/66357/70130）空头排列，SMA50 死叉 SMA200，MACD（-5596）仍低于信号线（-5371）。恐慌贪婪指数仅 5（极度恐慌），趋势与动量指标一致偏空。"
       },
       {
         "symbol": "META",
         "display_name": "Meta (META)",
         "stance": "偏上行",
-        "rationale": "Meta报649.34，近5日逆势上涨3.48%，站上SMA20(625.15)与SMA200(627.28)，MACD(2.6269)上穿信号线(-3.5914)形成金叉、红柱扩张，RSI14为54位于中轴上方；趋势标记中性，但相对强势令其技术面偏上行。"
+        "rationale": "现价 649.34 站上 SMA20（625.15），五日 +3.48%、单日仅 -0.28%，在普跌行情中相对抗跌；MACD（2.63）已上穿信号线（-3.59）形成金叉结构，RSI14 = 54 处于中性偏强区域，为当日主要资产中技术结构相对偏多的标的。"
       },
       {
-        "symbol": "TSLA",
-        "display_name": "特斯拉 (TSLA)",
+        "symbol": "ETH-USD",
+        "display_name": "以太坊 (ETH-USD)",
         "stance": "中性",
-        "rationale": "特斯拉报347.87，5日大跌18.1%后单日仅-0.33%，跌势暂缓；SMA50上穿SMA200仍存金叉，但MACD(-3.3843)低于信号线(2.8059)呈死叉，价格低于SMA20(386.48)与SMA200(380.11)，RSI14为38.1，多空信号交织，技术面中性。"
+        "rationale": "信号矛盾：中期仍偏空——SMA50 死叉 SMA200、较 52 周高回撤 57.1%；但 MACD（-133.25）已上穿信号线（-140.40）形成金叉，五日 +9.79% 显示短线动量修复，RSI14 = 34.1 临近超卖。中期下行趋势与短线金叉并存，技术状态中性。"
       },
       {
-        "symbol": "PDD",
-        "display_name": "拼多多 (PDD)",
+        "symbol": "0700.HK",
+        "display_name": "腾讯控股 (0700.HK)",
         "stance": "中性",
-        "rationale": "拼多多报87.46，5日+2.50%，站上SMA20(84.74)与SMA50(81.81)，MACD(1.9055)略高于信号线(1.7690)红柱收窄，RSI14为57.2偏多；但价格仍低于SMA200(88.18)，趋势标记中性，上行信号未完全确认，定为中性。"
+        "rationale": "单日 +0.52%、五日 +2.22%，是当日少数收红标的；MACD（-12.83）上穿信号线（-14.76）构成金叉，RSI14 = 41.9 中性偏弱；但价格 349.4 仍低于 SMA20/50/200（352.51/385.98/448.10）呈空头排列，短线修复信号与中期下行趋势并存，方向信号中性。"
       }
     ],
-    "risk_caveat": "本报告仅基于公开行情计算的技术指标进行客观状态描述，不构成任何投资建议或涨跌预测。技术指标存在滞后性与失效可能，过去走势不代表未来表现。本内容仅供技术指标解读参考，据此操作风险自负。",
+    "risk_caveat": "本报告仅为基于公开行情的技术指标解读，不构成任何投资建议或买卖依据；指标存在滞后性，过去走势不代表未来表现，仅供技术指标解读参考，请独立判断并自担风险。",
     "tickers": [
       {
         "symbol": "SPY",
@@ -359,18 +359,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 46813.7,
-        "pct1Day": -7.152756219556106,
-        "pct5Day": 8.822665916259902,
-        "pct52WeekHigh": -52.162872494139634,
-        "pct52WeekLow": 14.559955442366892,
-        "sma20": 54987.0708984375,
-        "sma50": 66349.960859375,
-        "sma200": 70128.47974609376,
-        "rsi14": 30.104143484491303,
-        "macd": -5624.173679941254,
-        "macdSignal": -5376.836524735239,
-        "macdHistogram": -247.33715520601436,
+        "currentPrice": 47164.74,
+        "pct1Day": -6.456526345466104,
+        "pct5Day": 9.638690042599926,
+        "pct52WeekHigh": -51.80415815966795,
+        "pct52WeekLow": 15.419001549777512,
+        "sma20": 55004.6228515625,
+        "sma50": 66356.981640625,
+        "sma200": 70130.23494140625,
+        "rsi14": 30.495939601024773,
+        "macd": -5596.170563844389,
+        "macdSignal": -5371.235901515866,
+        "macdHistogram": -224.9346623285228,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -391,18 +391,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 1445.76,
-        "pct1Day": -4.229390180179,
-        "pct5Day": 8.876827362573831,
-        "pct52WeekHigh": -57.451338220100034,
-        "pct52WeekLow": 16.076642249325364,
-        "sma20": 1585.4285095214843,
-        "sma50": 1911.0527954101562,
-        "sma200": 2065.035166015625,
-        "rsi14": 33.52030727201529,
-        "macd": -134.21857587539466,
-        "macdSignal": -140.59205255215227,
-        "macdHistogram": 6.373476676757605,
+        "currentPrice": 1457.85,
+        "pct1Day": -3.4285195842836735,
+        "pct5Day": 9.787297179703582,
+        "pct52WeekHigh": -57.09552998019923,
+        "pct52WeekLow": 17.0473196818137,
+        "sma20": 1586.0330078125,
+        "sma50": 1911.2945947265625,
+        "sma200": 2065.0956158447266,
+        "rsi14": 34.11658972725232,
+        "macd": -133.2541341575352,
+        "macdSignal": -140.39916420858037,
+        "macdHistogram": 7.1450300510451825,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -428,18 +428,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 57.92,
-        "pct1Day": -7.155855259464842,
-        "pct5Day": 2.434479838089711,
-        "pct52WeekHigh": -60.92189777082096,
-        "pct52WeekLow": 8.611960892193252,
-        "sma20": 66.7903570175171,
-        "sma50": 79.69208961486817,
-        "sma200": 86.27888578414917,
-        "rsi14": 31.68131215803939,
-        "macd": -5.7555534794178556,
-        "macdSignal": -5.6496315105804475,
-        "macdHistogram": -0.10592196883740801,
+        "currentPrice": 58.27,
+        "pct1Day": -6.594815020183291,
+        "pct5Day": 3.053472723851651,
+        "pct52WeekHigh": -60.6857559237869,
+        "pct52WeekLow": 9.268283169684063,
+        "sma20": 66.807857131958,
+        "sma50": 79.69908966064453,
+        "sma200": 86.28063579559326,
+        "rsi14": 32.01532527131644,
+        "macd": -5.727633068913825,
+        "macdSignal": -5.644047428479642,
+        "macdHistogram": -0.08358564043418326,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -573,18 +573,18 @@
         "group": "commodity-fx",
         "currency": "USD",
         "exchangeName": "CMX",
-        "currentPrice": 3686.8,
-        "pct1Day": -3.0248841956739065,
-        "pct5Day": -2.2302342815166933,
-        "pct52WeekHigh": -34.00164691561347,
-        "pct52WeekLow": 7.63751021838142,
-        "sma20": 3720.9,
-        "sma50": 3947.9999853515624,
-        "sma200": 4355.586499023438,
-        "rsi14": 41.59510307301701,
-        "macd": -60.407803124946895,
-        "macdSignal": -85.84607289400633,
-        "macdHistogram": 25.43826976905943,
+        "currentPrice": 3680.4,
+        "pct1Day": -3.193225505521931,
+        "pct5Day": -2.399955042230131,
+        "pct52WeekHigh": -34.11621495829007,
+        "pct52WeekLow": 7.450659815485236,
+        "sma20": 3720.5799926757813,
+        "sma50": 3947.871982421875,
+        "sma200": 4355.554498291016,
+        "rsi14": 41.24618595330606,
+        "macd": -60.91835612085151,
+        "macdSignal": -85.94818349318726,
+        "macdHistogram": 25.029827372335745,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -600,18 +600,18 @@
         "group": "commodity-fx",
         "currency": "USD",
         "exchangeName": "NYM",
-        "currentPrice": 81.08,
-        "pct1Day": -1.134010623101317,
-        "pct5Day": -3.888099320318266,
-        "pct52WeekHigh": -32.13927017073988,
-        "pct52WeekLow": 47.47180793015642,
-        "sma20": 83.93700065612794,
-        "sma50": 90.65800033569336,
-        "sma200": 89.48990016937256,
-        "rsi14": 38.66148900192664,
-        "macd": -2.444767654961467,
-        "macdSignal": -2.574285926420086,
-        "macdHistogram": 0.12951827145861916,
+        "currentPrice": 80.9,
+        "pct1Day": -1.3534960459903282,
+        "pct5Day": -4.101470584777343,
+        "pct52WeekHigh": -32.289922999665215,
+        "pct52WeekLow": 47.144416151327775,
+        "sma20": 83.92800064086914,
+        "sma50": 90.65440032958985,
+        "sma200": 89.48900016784668,
+        "rsi14": 38.356744171585525,
+        "macd": -2.4591266536649528,
+        "macdSignal": -2.577157726160783,
+        "macdHistogram": 0.11803107249583045,
         "trend": "neutral",
         "rsiState": "normal",
         "signals": []
@@ -622,24 +622,28 @@
         "group": "commodity-fx",
         "currency": "CNY",
         "exchangeName": "CCY",
-        "currentPrice": 6.6776,
-        "pct1Day": 0.049440482411186884,
-        "pct5Day": 0.25522947080641406,
-        "pct52WeekHigh": -5.469988674971688,
-        "pct52WeekLow": 0.4452466907340598,
-        "sma20": 6.666760063171386,
-        "sma50": 6.6761440086364745,
-        "sma200": 6.759846484661102,
-        "rsi14": 54.25425028728644,
-        "macd": -0.0017787512489846335,
-        "macdSignal": -0.0036162324588782067,
-        "macdHistogram": 0.0018374812098935732,
-        "trend": "neutral",
+        "currentPrice": 6.6685,
+        "pct1Day": -0.080914117799119,
+        "pct5Day": 0.12762992166123577,
+        "pct52WeekHigh": -5.598810872027182,
+        "pct52WeekLow": 0.30836341756919655,
+        "sma20": 6.666665053367614,
+        "sma50": 6.675424003601075,
+        "sma200": 6.758703985214233,
+        "rsi14": 48.70064685358876,
+        "macd": -0.0015927714694896622,
+        "macdSignal": -0.003211540261000498,
+        "macdHistogram": 0.0016187687915108356,
+        "trend": "bearish",
         "rsiState": "normal",
         "signals": [
           {
             "type": "near-52w-low",
             "label": "接近 52 周低"
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
           }
         ]
       },
@@ -746,13 +750,13 @@
       "timestamp": "2026-12-11T00:00:00.000Z"
     },
     "crypto_global": {
-      "totalMarketCapUsd": 1733778963500.3337,
-      "total24hVolumeUsd": 69500094447.81528,
-      "marketCapChangePct24h": -7.6186989734568415,
-      "btcDominance": 54.15826029511488,
-      "ethDominance": 10.165052291078823,
+      "totalMarketCapUsd": 1743546725612.3723,
+      "total24hVolumeUsd": 69942363479.73903,
+      "marketCapChangePct24h": -7.647253092291698,
+      "btcDominance": 54.169641429271145,
+      "ethDominance": 10.182293262015172,
       "activeCryptocurrencies": 20952
     },
-    "generated_at": "2026-12-11T00:08:14.761Z"
+    "generated_at": "2026-12-11T00:51:38.368Z"
   }
 }

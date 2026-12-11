@@ -6,120 +6,120 @@
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "excerpt": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, opencl",
-      "meta": "Python · ★ 21,719 · 🍴 2,035 · 📈 845 stars today",
+      "meta": "Python · ★ 21,746 · 🍴 2,036 · 📈 832 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "让 AI 在聊天中干活的机器人框架：支持 Workflow、Agent 与知识库编排，内置插件系统，可接入 Telegram、微信、企业微信、飞书、钉钉、QQ、Discord 等主流平台，并对接 ChatGPT 等大模型，适合搭建客服、社群助手等对话型 AI 应用。"
+      "summary": "面向多平台聊天场景的 AI 机器人框架，可在 Discord、Slack、Telegram、QQ、微信、飞书、钉钉等十余个即时通讯平台部署 AI Agent。支持 Workflow 编排、知识库接入与插件系统，让 AI 直接在对话里干活，适合搭建客服、社群助手类机器人。"
     },
     {
       "sourceId": "github-trending",
       "title": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "excerpt": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "meta": "Rust · ★ 16,428 · 🍴 1,379 · 📈 1,750 stars today",
+      "meta": "Rust · ★ 16,468 · 🍴 1,385 · 📈 1,741 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "开源推理引擎，将大模型分层分布到 GPU、内存和 SSD 上协同运行，让普通 Mac 和 PC 也能跑大参数模型。兼容 Apple Silicon、NVIDIA、AMD、Intel GPU 及纯 CPU，适合没有高端显卡、想在本地部署开源模型的用户。"
+      "summary": "开源推理引擎，通过将大模型分层分布到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能运行超大模型。支持 Apple Silicon、NVIDIA、AMD、Intel GPU 及纯 CPU，解决本地显存不足跑不动大模型的痛点，适合在消费级硬件上部署 LLM 的用户。"
     },
     {
       "sourceId": "github-trending",
       "title": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "meta": "JavaScript · ★ 35,842 · 🍴 2,451 · 📈 438 stars today",
+      "meta": "JavaScript · ★ 35,849 · 🍴 2,451 · 📈 438 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "本地运行的免费插件，解决编程 Agent 上下文窗口被工具输出占满的问题。通过沙箱执行与 SQLite FTS5 全文检索，让 Agent 按需查询而非直接接收完整输出，上下文字节数减少约 99%。兼容 Claude Code、Codex、OpenCode、Gemini CLI 等工具。"
+      "summary": "本地运行的免费插件，解决编码 Agent 上下文窗口被工具输出占满的问题。它将工具结果存入沙箱并用 SQLite FTS5 建立全文索引，Agent 按需检索，官方称可减少约 99% 的上下文字节。兼容 Claude Code、Codex、OpenCode、Gemini 等主流编码工具。"
     },
     {
       "sourceId": "github-trending",
       "title": "forcedotcom/sf-skills",
       "url": "https://github.com/forcedotcom/sf-skills",
       "excerpt": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "meta": "Python · ★ 1,339 · 🍴 454 · 📈 4 stars today",
+      "meta": "Python · ★ 1,344 · 🍴 454 · 📈 6 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Salesforce 官方精选的 Agent 技能（skills）合集，为应用开发提供规范化指令。针对 Agentforce Vibes 优化，同时兼容其他 AI 编程工具，帮助开发者让 AI Agent 按 Salesforce 最佳实践写代码，适合其生态内的开发团队。"
+      "summary": "Salesforce 官方维护的 Agent 技能（skills）合集，为 AI 编码助手提供构建 Salesforce 应用所需的领域知识与最佳实践。针对 Agentforce Vibes 优化，同时兼容各类 AI 工具，适合在 Salesforce 平台上用 AI 辅助开发的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "excerpt": "The agent that grows with you",
-      "meta": "Python · ★ 270,204 · 🍴 61,719 · 📈 376 stars today",
+      "meta": "Python · ★ 270,221 · 🍴 61,722 · 📈 384 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Nous Research 推出的个人 AI Agent，理念是与你共同成长：通过持续积累记忆与个性化适配，随使用越来越了解用户。适合构建长期陪伴型个人助手，具体架构与功能可查阅仓库文档。"
+      "summary": "Nous Research 推出的开源 AI Agent 项目，主打'与你一同成长'，让 Agent 随使用不断积累记忆、适应用户的习惯与偏好，而非一次性配置。官方披露细节较少，适合关注个性化、长期陪伴型 Agent 方向的开发者尝鲜与跟进。"
     },
     {
       "sourceId": "github-trending",
       "title": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
       "excerpt": "Hindsight: Agent Memory That Learns",
-      "meta": "Python · ★ 69,638 · 🍴 8,440 · 📈 2,236 stars today",
+      "meta": "Python · ★ 69,653 · 🍴 8,441 · 📈 2,235 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "专注于 AI Agent 记忆层的项目，为智能体提供可学习的长期记忆能力，让 Agent 在多轮交互中记住用户偏好与历史上下文并持续改进。适合开发需要长期记忆的个人助手或多轮对话应用，细节见仓库文档。"
+      "summary": "面向 AI Agent 的记忆系统，主打'会学习的记忆'，让 Agent 从历史交互中沉淀和更新知识，而不是简单存储对话记录，从而在长任务中保持上下文连贯。适合为聊天机器人、自动化 Agent 构建长期记忆层的开发者，具体实现细节官方描述较少。"
     },
     {
       "sourceId": "github-trending",
       "title": "XiaomingX/ai-money-maker-handbook",
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
       "excerpt": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "meta": "CSS · ★ 10,948 · 🍴 1,004 · 📈 1,193 stars today",
+      "meta": "CSS · ★ 10,971 · 🍴 1,007 · 📈 1,184 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "AI 副业赚钱方法合集，系统整理利用 AI 开展副业项目的思路、工具与实操案例，帮助读者借 AI 增加额外收入。中英双语版本，适合想尝试 AI 变现的个人与自由职业者。"
+      "summary": "中文为主的 AI 副业项目指南合集，梳理利用 ChatGPT 等 AI 工具变现的多种路径，如内容创作、自媒体、自动化服务等副业玩法并附操作思路。适合想借助 AI 增加额外收入的个人创作者、自由职业者参考入门。"
     },
     {
       "sourceId": "github-trending",
       "title": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "excerpt": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "meta": "Rust · ★ 4,507 · 🍴 145 · 📈 918 stars today",
+      "meta": "Rust · ★ 4,530 · 🍴 145 · 📈 948 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Zed 编辑器团队开源的 Rust UI 框架，基于 GPU 加速渲染，混合 immediate mode 与 retained mode 两种范式，兼顾性能与开发效率。它是驱动 Zed 高性能界面的核心库，适合构建高帧率桌面应用。"
+      "summary": "Zed 编辑器团队开源的 Rust UI 框架，采用 GPU 加速渲染，混合 immediate mode 与 retained mode 两种模式，兼顾渲染性能与开发效率，正是 Zed 流畅体验的底层支撑。适合用 Rust 构建高性能桌面应用的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "excerpt": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "meta": "TypeScript · ★ 92,263 · 🍴 14,473 · 📈 357 stars today",
+      "meta": "TypeScript · ★ 92,272 · 🍴 14,474 · 📈 239 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "开源的全球实时情报看板，聚合地缘政治、冲突动态、航运要道、金融市场与国家风险等数据，提供 Web 仪表盘、REST API 与 MCP server 三种接入方式。适合分析师、研究者或 AI Agent 实时获取世界局势信息。"
+      "summary": "开源实时全球情报仪表盘，聚合地缘政治动态、武装冲突、航运要道、金融市场与国家风险等数据，提供 Web 界面、REST API 和 MCP server 三种接入方式。适合分析师、研究者，或需要把全球局势数据接入 AI Agent 的用户。"
     },
     {
       "sourceId": "github-trending",
       "title": "MiniMax-AI/minimax-code",
       "url": "https://github.com/MiniMax-AI/minimax-code",
       "excerpt": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "meta": "TypeScript · ★ 2,980 · 🍴 390 · 📈 200 stars today",
+      "meta": "TypeScript · ★ 2,988 · 🍴 392 · 📈 201 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "MiniMax 团队推出的编程智能体项目，主打在成本与注意力（上下文长度）受限条件下高效交付代码智能，强调低消耗、高性价比的 AI 编码能力。适合预算敏感、需要 AI 辅助编程的开发者，细节见仓库文档。"
+      "summary": "MiniMax 官方发布的代码智能项目，主题为'在成本与注意力约束下交付智能'，探索如何在有限算力预算与模型上下文注意力限制下提供高质量编程能力。仓库信息尚少，适合关注高性价比代码模型与工具链的开发者关注。"
     },
     {
       "sourceId": "github-trending",
       "title": "elastic/elasticsearch",
       "url": "https://github.com/elastic/elasticsearch",
       "excerpt": "Free and Open Source, Distributed, RESTful Search Engine",
-      "meta": "Java · ★ 79,424 · 🍴 26,220 · 📈 233 stars today",
+      "meta": "Java · ★ 79,427 · 🍴 26,220 · 📈 238 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Elastic 官方开源的分布式搜索引擎，基于 Lucene 构建，通过 RESTful API 提供全文检索、日志分析与向量搜索能力，支持水平扩展与高可用。广泛用于日志分析（ELK）、站内搜索、可观测性与 RAG 检索等场景。"
+      "summary": "经典的分布式全文搜索引擎，基于 Apache Lucene 构建，提供 RESTful API，支持全文检索、聚合分析与向量搜索，可横向扩展处理海量数据。广泛用于日志分析（ELK 栈）、站内搜索、可观测性等场景，是搜索领域的事实标准之一。"
     },
     {
       "sourceId": "github-trending",
       "title": "PurpleDoubleD/locally-uncensored",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "excerpt": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "meta": "TypeScript · ★ 7,355 · 🍴 1,046 · 📈 1,094 stars today",
+      "meta": "TypeScript · ★ 7,380 · 🍴 1,048 · 📈 1,102 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "桌面端一站式本地 AI 工作台，把聊天对话、图像与视频生成和编程 Agent 集成进一个免费开源应用。支持 Windows 与 Linux，免 Docker、免命令行、无需云端，开箱即用，适合想在本地隐私运行模型的普通用户。"
+      "summary": "桌面端一体化本地 AI 工作室，集聊天对话、图像与视频生成、编码 Agent 于一身，免费开源。支持 Windows 和 Linux，无需 Docker、终端或云端服务，开箱即用，适合想在本地无审查、无限制运行多种 AI 能力的个人用户。"
     },
     {
       "sourceId": "v2ex-hot",
@@ -240,10 +240,10 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "Apple 美区礼品卡 官网，支付宝，pockyt 网站全部无法购买了，还有什么其他途径吗",
-      "url": "https://www.v2ex.com/t/1263099",
-      "excerpt": "12 回复 · Apple 节点",
-      "publishedAt": "2026-12-08T08:29:49.000Z",
+      "title": "好奇，小厂招 FDE 都是干啥的？",
+      "url": "https://www.v2ex.com/t/1263604",
+      "excerpt": "11 回复 · 程序员 节点",
+      "publishedAt": "2026-12-10T05:59:22.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -339,10 +339,10 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "比较好奇的是只有 AI 生成的「中文文章」才会有 AI 味吗？ 英语母语的看 AI 英语文章也会有吗？",
-      "url": "https://www.v2ex.com/t/1263662",
-      "excerpt": "6 回复 · 程序员 节点",
-      "publishedAt": "2026-12-10T08:00:03.000Z",
+      "title": "和朋友聊天，他说只要让 qwen3.8-fn, strata 推理的，一直跑就能把 fcitx 用 rust 实现一遍，跑了一周你们猜怎么样",
+      "url": "https://www.v2ex.com/t/1260900",
+      "excerpt": "4 回复 · Linux 节点",
+      "publishedAt": "2026-11-30T04:15:20.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -354,7 +354,7 @@
       "publishedAt": "2026-12-10T15:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 宣布向 Housing Accelerator Fund 提供最高1亿美元贷款，帮助旧金山陷入停滞的住房项目重新开工。"
+      "summary": "OpenAI 宣布向 Housing Accelerator Fund 提供最高 1 亿美元贷款，目标是帮助旧金山陷入停滞的住房项目启动动工。"
     },
     {
       "sourceId": "openai-news",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-10T14:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "适逢国际人权日，OpenAI 面向使用 AI 的人权捍卫者发布资源指南，内容涵盖账号安全防护、数据管理与问题举报。"
+      "summary": "适逢国际人权日，OpenAI 面向使用 AI 的人权捍卫者发布实用资源，指导其保护账号安全、管理数据以及报告相关问题。"
     },
     {
       "sourceId": "openai-news",
@@ -374,7 +374,7 @@
       "publishedAt": "2026-12-10T12:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 发布澳大利亚用户附加隐私说明，介绍其计算机程序可能使用哪些个人信息来管理账户并为用户提供个性化服务。"
+      "summary": "OpenAI 发布面向澳大利亚用户的附加隐私说明，介绍其程序如何使用个人信息来管理账户并为用户实现服务个性化。"
     },
     {
       "sourceId": "openai-news",
@@ -384,7 +384,7 @@
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 与 Ligo Biosciences 共建 CryoAnalysisBench 基准，用100项冷冻电镜任务测试 AI 能力；GPT-6.2 Astra 在部分较简单的分子结构上达到专家水平。"
+      "summary": "OpenAI 与 Ligo Biosciences 共建 CryoAnalysisBench 基准，用 100 项冷冻电镜任务测试 AI 重建分子结构的能力；GPT-6.2 Astra 在部分较简单的分子结构上达到与专家相当的结果。"
     },
     {
       "sourceId": "openai-news",
@@ -628,7 +628,7 @@
       "publishedAt": "2026-12-10T17:06:40.000Z",
       "category": "tech",
       "source": "DeepMind Blog",
-      "summary": "Google DeepMind 发布面向真实世界音频的转写技术，强调准确性与稳健性，可应对嘈杂、复杂场景下的语音识别需求。"
+      "summary": "Google DeepMind 发布面向真实世界音频的语音转录技术，强调其在嘈杂、复杂实际场景中兼顾准确性与稳健性，提升语音识别的实用性。"
     },
     {
       "sourceId": "deepmind-blog",
@@ -638,7 +638,7 @@
       "publishedAt": "2026-12-10T13:59:25.000Z",
       "category": "tech",
       "source": "DeepMind Blog",
-      "summary": "Google DeepMind 推出 AlphaFold Kinome，利用蛋白质3D结构数据绘制六个物种的激酶信号通路，刻画细胞内部的信号传导网络。"
+      "summary": "Google DeepMind 推出 AlphaFold Kinome，利用蛋白质 3D 结构绘制跨六个物种的细胞信号传导图谱，揭示细胞内部的信号「线路」。"
     },
     {
       "sourceId": "deepmind-blog",
@@ -900,7 +900,7 @@
       "publishedAt": "2026-12-10T19:15:09.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "NVIDIA 在 Hugging Face 发文，介绍 Nemotron 系列模型背后的开放训练数据。"
+      "summary": "Hugging Face 发布博客，介绍 NVIDIA Nemotron 系列模型背后的开放训练数据，说明数据集的构成、来源与构建流程等细节。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -910,7 +910,7 @@
       "publishedAt": "2026-12-10T15:05:52.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "艾伦人工智能研究所（Allen AI）宣布与 Google Cloud 合作，将使用 TPU 训练下一代开源模型 Olmo，相关消息于 NeurIPS 期间公布。"
+      "summary": "艾伦人工智能研究所（Ai2）宣布将使用谷歌云 TPU 训练下一代 Olmo 开源模型，相关合作内容在 NeurIPS 期间发布。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -920,7 +920,7 @@
       "publishedAt": "2026-12-10T09:18:08.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "QVAC 发布 TranscribePsy2 多语言语音识别模型，识别准确率进一步提升，支持从手机端到 GPU 的跨设备部署。"
+      "summary": "QVAC 发布 TranscribePsy2 语音识别模型，主打更高准确度的多语言识别，支持从手机到 GPU 的多平台部署，覆盖端侧到云端场景。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -930,7 +930,7 @@
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Phonon 宣布其文本转语音（TTS）模型新增语言支持，现已覆盖15种语言，进一步扩展多语言语音合成能力。"
+      "summary": "Hugging Face 发布博客宣布，Phonon 文本转语音（TTS）模型现已支持 15 种语言，进一步扩展其多语言语音合成能力。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -940,7 +940,7 @@
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Color 在 Hugging Face 发文，介绍如何利用开源模型加速其语音产品 Beta 版的开发进程。"
+      "summary": "Hugging Face 发布博客，介绍 Color 如何借助开放模型加速其产品测试版（beta）的开发，提升迭代效率。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -950,7 +950,7 @@
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Hugging Face 介绍面向欧盟 AI 办公室「有害操纵」评估的开放标准化报告方案，旨在统一评估结果的披露与呈现方式。"
+      "summary": "Hugging Face 介绍面向欧盟 AI 办公室「有害操纵」评估的开放、标准化报告方案，旨在统一评估结果的披露格式。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -1177,7 +1177,7 @@
       "meta": "👍 153",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 CausalViT，一种可扩展至百万级视觉 token 的原生因果视觉编码器，在恒定历史内存下保留细粒度空间语义。核心采用 3:1 混合时空骨干，将帧内双向交互与跨帧严格因果注意力结合，适配长视频流式处理。"
+      "summary": "提出原生因果视觉编码器 CausalViT，在恒定历史内存下扩展至百万级视觉 token，同时保留细粒度空间语义。核心为 3:1 混合时空骨干，帧内双向交互、跨帧严格因果，兼顾长视频理解效率与精度。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1188,7 +1188,7 @@
       "meta": "👍 52",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "发布 WeMM-Embedding-Omni 全模态嵌入模型系列，覆盖 0.9B 至 35B-A3B 多种规模，支持灵活输出维度，处理文本、图像、视觉文档等多模态输入，在跨模态、跨任务、跨规模上推进嵌入模型前沿。"
+      "summary": "WeMM-Embedding-Omni 是通用全模态 embedding 模型家族，覆盖 0.9B 至 35B-A3B 多种规模，支持灵活输出维度，统一处理文本、图像、视觉文档等多模态输入，在多任务与多尺度上推进 embedding 前沿。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1199,7 +1199,7 @@
       "meta": "👍 34",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 Spec2Repo 基准，评测编码智能体从行为规格描述从零构建软件的能力：智能体自主完成全部设计决策，基准仅用单元测试验证代码正确性，避免固定设计答案带来的评测偏差。"
+      "summary": "Spec2Repo 评测从行为规格生成软件的 coding agent：agent 依据自然语言描述从零构建软件并自行完成全部设计决策，基准不干预设计，仅用单元测试检验代码正确性，用于评估智能体的自主软件构建能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1210,7 +1210,7 @@
       "meta": "👍 34",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "SAMTok-v2 改进对象 token 化器，用两个离散 token 表示任意对象并支持灵活提示，配合大规模密集接地数据，使多模态大模型无需改动架构即可通过 next-token prediction 学会区域理解与掩码生成。"
+      "summary": "SAMTok-v2 提出灵活提示式对象 tokenizer，用离散 token 表示图像对象，并配套大规模密集 grounding 数据，让 MLLM 无需改动架构、仅通过 next-token prediction 即可学会区域理解与 mask 生成等像素级能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1221,7 +1221,7 @@
       "meta": "👍 29",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "指出现有 GUI grounding 基准只关注目标定位，忽略「何时不该点击」的可操作性判断。ClickWise 将评测从目标存在性扩展到可行动性，要求智能体识别错误点击会破坏任务进展的场景。"
+      "summary": "ClickWise 关注 GUI grounding 中的可点击性问题：一次误点可能让整个任务脱轨，agent 不仅要知道点哪里，还需判断何时不应点击。现有基准只考察目标定位，该工作推动评测从目标存在性转向可操作性。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1232,7 +1232,7 @@
       "meta": "👍 27",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "针对前馈 3D/4D 重建难以恢复细结构与锐利边界的问题，提出 CROSSBOW：在冻结权重上对 4D 表示做跨门控精细化，提升表示质量以保留细节，实现高分辨率重建并保持计算高效。"
+      "summary": "针对前馈 3D/4D 重建难以恢复细结构与锐利边界的问题，CROSSBOW 在冻结权重之上构建 cross-gated 4D 表示精炼机制，通过提升表示质量弥补解码器上限，实现高效的高分辨率视频重建。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1243,7 +1243,7 @@
       "meta": "👍 16",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 Robot Daily Exam 基准，评测 LLM 驱动的机器人操作智能体。区别于孤立任务评测，它纳入持续人机交互、物理状态持久性与跨天自我改进，更贴近真实日常工作场景。"
+      "summary": "Robot Daily Exam 基准评测作为 robot-use agent 的 LLM 在日常工作中控制实体机器人的能力，纳入持续人机交互、物理状态跨日留存与自我改进等维度，弥补现有具身基准只测孤立任务的不足。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1254,7 +1254,7 @@
       "meta": "👍 16",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "针对 VLA 策略逐任务微调成本高、执行延迟大的问题，提出 Bind-and-Reconstruct 后训练方法，使预训练 VLA 策略获得 In-Context Learning 能力，绑定示例上下文即可泛化到新任务，无需重复微调。"
+      "summary": "为避免 VLA 策略逐任务微调带来的累积算力开销与执行延迟，提出 Bind-and-Reconstruct 后训练方法，让预训练 VLA 具备 In-Context Learning 能力，从演示中绑定并重构新任务而无需重新微调。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1265,7 +1265,7 @@
       "meta": "👍 12",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "现有模拟器将物理与重型图形管线绑定，形成真实感渲染并发瓶颈。SpatialRT 解耦物理与渲染，在统一物理世界支持操作、足式运动、导航、飞行等大规模闭环交互，实现超 200 倍加速的照片级具身仿真。"
+      "summary": "现有模拟器将物理与重型图形管线绑定，照片级渲染并发受限。SpatialRT 解耦两者，实现超过 200 倍加速的照片级具身仿真，支持操作、腿足运动、室内导航与 3D 飞行的统一物理世界闭环交互训练。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1276,7 +1276,7 @@
       "meta": "👍 9",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "Transformer 的 KV 内存随上下文线性增长，主导训练与推理的峰值内存和延迟。论文借鉴主动刷新思想，提出自适应大小可刷新内存，避免每步全量重评估，在长上下文训练中控制内存与延迟开销。"
+      "summary": "Transformer 的 KV 记忆被动保留、随上下文线性增长，成为峰值内存与延迟瓶颈。该工作借鉴需主动刷新才能存续的记忆机制，提出规模自适应、可刷新的记忆方法，以支持长上下文训练与推理。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1287,7 +1287,7 @@
       "meta": "👍 8",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "物体中心世界模型常将几何隐式编码于 slot 或用学习式编码器估计。MaskWM 改为直接从掩码推导物体几何，据此预测物体运动与交互，为视觉世界建模提供更可靠的几何表示。"
+      "summary": "MaskWM 是以对象为中心的世界模型，从分割 mask 直接推导几何属性，替代在 slot 中隐式编码或用学习式编码器估计几何的做法，从而更准确地预测对象运动与交互，改进视觉世界建模。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1298,7 +1298,7 @@
       "meta": "👍 7",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "在 230 个任务上用同一 M4 模型测试八种主流编码智能体 harness，发现顶级成绩趋同但单任务 token 成本相差近三倍。论文强调 harness 工程对智能体效率的重要性，需兼顾性能与计算开销。"
+      "summary": "同一 M4 checkpoint 在 8 个主流 coding harness 与 230 个任务上测试：顶尖准确率趋同，但单任务 token 开销相差近 3 倍，表明 harness 工程并非模型外包装，而是决定智能体效率与成本的关键。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1309,7 +1309,7 @@
       "meta": "👍 5",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "现有演示生成系统聚焦静态幻灯片外观，代码到视频智能体产出不可交互的视频。Code2LiveDeck 用智能体生成可执行程序驱动的动态交互式演示文稿，支持动画、交互与演讲者实时控制。"
+      "summary": "Code2LiveDeck 用 agentic 代码生成方式制作动态演示：突破现有系统只优化静态幻灯片或产出非交互视频的局限，生成带动画与交互、可被演讲者和观众实时操控的 live deck。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1320,7 +1320,7 @@
       "meta": "👍 5",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "冻结的 VLA 策略在熟悉场景遇到新指令时，常在闭环执行中漂移回训练先验偏好的目标。论文提出免训练的指令写回方法，将指令信息持续写回推理过程，纠正漂移，使策略准确响应新指令。"
+      "summary": "冻结 VLA 策略在熟悉场景的新指令下常受训练先验干扰而动作漂移，如无法区分仅颜色不同的两个杯子。该工作提出免训练的指令写回方法，在闭环执行中持续引导策略响应新指令。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1331,7 +1331,7 @@
       "meta": "👍 5",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "个人 AI 智能体需理解用户多年积累的照片、截图、视频等多模态数据。论文研究长时程个人视觉数据上的推理学习，使智能体跨时间整合视觉证据并据此代表用户行动。"
+      "summary": "个人 AI agent 的用户数据多为跨年累积在智能设备上的照片、截图、视频等多模态内容。该工作研究模型在此类长时程个人视觉数据上的推理训练，以理解用户上下文并代其行动。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1342,7 +1342,7 @@
       "meta": "👍 5",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "标准 image captioning 孤立描述图像，忽略个人上下文与跨图像关联。提出 pix2mem-agent 记忆写入智能体，自主学习将孤立图注转化为带上下文的视觉记忆，提升个人 AI 智能体的情境理解能力。"
+      "summary": "提出 pix2mem-agent 记忆书写 agent：自动将孤立的图像描述转化为带个人上下文的视觉记忆，捕捉跨图像的联系与背景信息，为个人 AI agent 构建更有意义的长期记忆。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1353,7 +1353,18 @@
       "meta": "👍 3",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "文生视频扩散模型难以忠实生成含多对象关系的提示，现有框级引导方案存在局限。论文提出场景图引导方法，以场景图约束对象间关系，改善视频中多关系呈现的准确性。"
+      "summary": "文生视频扩散模型难以正确呈现多个对象间的关系。该工作提出基于场景图的引导方法，替代需要额外框输入的 box 引导，以场景图结构化约束去噪过程，减少对象关系缺失或错位。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "url": "https://huggingface.co/papers/2612.09588",
+      "excerpt": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM a",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 3",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "MFlashKV 面向稀疏注意力长上下文服务进行模型与存储基础设施协同设计：多轮 agent 工作流中 KV 历史庞大且相关块动态变化，该方法在保留完整 KV 状态的前提下突破 GPU HBM 容量限制，提升服务性能。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1364,7 +1375,7 @@
       "meta": "👍 2",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "论文揭示时序视频基准在很大程度上只奖励标注统计特征：时段长短与事件边界分布。一个不读任何帧、仅凭这些统计的预测器即可获得可观分数，说明此类基准需重新设计以真正考核视频理解。"
+      "summary": "时序视频基准存在缺陷：一个不读任何帧、仅依据标注统计特征（时刻持续时长与事件边界分布均匀度）的预测器即可获得高准确率，说明大量题目无需看视频便可作答，呼吁更鲁棒的基准设计。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1375,18 +1386,7 @@
       "meta": "👍 2",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "权重共享的循环语言模型通过重复执行层块增加计算深度而不增参数。论文将 looping 首次扩展至 700B 参数 MoE 模型（此前研究止步于数百亿级），系统研究其正则化效应与深度方向的效率表现。"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-      "url": "https://huggingface.co/papers/2612.09588",
-      "excerpt": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM a",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "meta": "👍 2",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "多轮智能体工作流中 KV 历史持续累积，且相关块随步骤动态漂移，保留完整 KV 状态会耗尽 GPU HBM。MFlashKV 通过模型与存储基础设施协同设计，实现高性能稀疏注意力长上下文推理服务。"
+      "summary": "循环语言模型以共享权重重复执行同一层块，在不增参数的情况下加深计算。该工作将 looping 扩展到 700B 参数的 MoE 模型，系统研究大规模下的正则化效果与效率收益，突破此前数百亿参数的验证规模。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1440,6 +1440,16 @@
     },
     {
       "sourceId": "huggingface-papers",
+      "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+      "url": "https://huggingface.co/papers/2612.14415",
+      "excerpt": "KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every link of an evidence chain. On MuSiQue, SnapKV keeps 90.5% of gold-evidence tokens across its caches yet",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 1",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
       "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
       "url": "https://huggingface.co/papers/2612.08720",
       "excerpt": "Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that fluency does not guarantee faithfulness. We evaluate an inherited write-back channel as a causal check by encoding contrasting English descriptions through the NLA reconstructor, injec",
@@ -1474,16 +1484,6 @@
       "url": "https://huggingface.co/papers/2611.41556",
       "excerpt": "Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly handle model symmetries. Output-based lineage measurements cannot distinguish weight descent from disti",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "meta": "👍 0",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
-      "url": "https://huggingface.co/papers/2612.09279",
-      "excerpt": "Model merging combines several finetuned experts into a single set of weights, but most merging methods assume a Euclidean weight space. In Orthogonal Finetuning (OFT), adapters lie on the Riemannian manifold SO(n), calling for the need of geometrically principled merging methods that give a full ge",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
       "meta": "👍 0",
       "category": "tech",
       "source": "HuggingFace Trending Papers"
@@ -1946,7 +1946,7 @@
       "publishedAt": "2026-12-10T21:51:50.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 联合 Syntax.fm 专访估值130亿美元的AI编程公司 Lovable 联合创始人兼 CTO Fabian，探讨「氛围编程」的工程实践：让100个编程智能体解决同一问题，先淘汰无法编译的答案，再评估多答案全部通过时的质量。"
+      "summary": "Latent Space 联合 Syntax.fm 专访 Lovable 联合创始人兼 CTO Fabian，探讨这家估值 130 亿美元的「氛围编程」公司的工程实践，包括让 100 个编程智能体求解同一问题、以能否编译通过筛选答案的测试思路。"
     },
     {
       "sourceId": "latent-space",
@@ -1956,7 +1956,7 @@
       "publishedAt": "2026-12-10T14:00:00.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 测试 Gemini、Jev、Clef 三种安全决策模型拦截被劫持工具调用的能力：结果显示 Gemini 表现领先，Jev 存在漏拦风险，Clef 成本约为两倍。"
+      "summary": "Latent Space 测试 Gemini、Jev 与 Clef 三种安全决策模型拦截被劫持工具调用的能力：Gemini 表现领先，Jev 存在泄露风险，Clef 成本约为两倍，且模型需同时不阻碍合法调用。"
     },
     {
       "sourceId": "latent-space",
@@ -1966,7 +1966,7 @@
       "publishedAt": "2026-12-10T04:44:23.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 12月9日 AI 快讯：Muse 应用月活跃用户约3000万，14日留存率达32%，表现超过 ChatGPT，「个人超级智能」赛道竞争升温。"
+      "summary": "Latent Space 12 月 9 日 AI 新闻综述聚焦个人超级智能竞争：Muse 月活跃用户约 3000 万，14 日留存率达 32%，超过 ChatGPT，并获用户正面评价。"
     },
     {
       "sourceId": "latent-space",
@@ -2213,33 +2213,32 @@
     },
     {
       "sourceId": "bloomberg-markets",
-      "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-      "excerpt": "Gold steadied — after the biggest one-day drop since September — as sticky US inflation cemented expectations for more rate hikes by the Federal Reserve.",
-      "publishedAt": "2026-12-10T23:35:47.000Z",
+      "title": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
+      "excerpt": "Ingenia Communities Group shares tumbled the most in more than 17 years after a potential takeover offer from Avid Property Group Holdings Ltd. fell through.",
+      "publishedAt": "2026-12-11T00:23:23.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "美国通胀顽固，强化了市场对美联储进一步加息的预期。金价在录得9月以来最大单日跌幅后企稳，利率前景的不确定性继续令贵金属承压。"
+      "summary": "澳大利亚Ingenia Communities Group股价创逾17年最大单日跌幅，因Avid Property Group Holdings撤回潜在收购要约，这是第二家放弃收购的公司。"
     },
     {
       "sourceId": "bloomberg-markets",
-      "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
-      "excerpt": "Peru’s central bank unexpectedly held its benchmark interest rate at 4.50% on Thursday, betting that a surge in inflation will prove temporary.",
-      "publishedAt": "2026-12-10T23:01:57.000Z",
+      "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
+      "excerpt": "South Korea’s LS Group plans to begin producing a rare-earth metal used in fighter jets and missiles at a factory in Vietnam next month, and will prioritize shipments to the US as Washington seeks to secure supplies of critical materials outside China.",
+      "publishedAt": "2026-12-11T00:17:31.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "秘鲁央行周四意外宣布暂停加息，将基准利率维持在4.50%不变，押注本轮通胀飙升将被证明是暂时现象。"
+      "summary": "韩国LS集团计划下月在越南工厂开始生产用于战斗机和导弹的稀土金属，并优先供应美国；华盛顿正寻求在中国之外保障关键材料供应。"
     },
     {
       "sourceId": "bloomberg-markets",
-      "title": "US Stock Futures Drop on AI Jitters, Dollar Jumps: Markets Wrap",
+      "title": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-      "excerpt": "US equity-index futures fell alongside Asian contracts as jitters over the rising cost of financing the artificial-intelligence buildout and prospects of further Fed tightening sparked a rout in technology stocks. The dollar posted its biggest gain since May 2025 on haven demand.",
+      "excerpt": "Asian stocks fell alongside US equity-index futures as mounting concerns over the rising cost of financing the artificial-intelligence buildout and prospects of further Fed tightening sparked a rout in technology shares. The dollar held its biggest gain since May 2025 on haven demand.",
       "publishedAt": "2026-12-10T22:22:23.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "对人工智能建设融资成本上升及美联储进一步收紧政策的担忧引发科技股抛售，美国股指期货随亚洲合约下跌；避险需求推动美元录得2025年5月以来最大涨幅。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2249,7 +2248,46 @@
       "publishedAt": "2026-12-10T23:04:47.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "尽管中东针对油轮的袭击不断升级，但市场对供应充裕的预期占据主导，油价本周料录得周线跌幅，宽松的供需前景持续压制油市表现。"
+      "summary": "原油本周料录得周线下跌，市场对供应充足的预期盖过了中东油轮遇袭事件不断升级的影响，油价承压走低。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-pharma-shares-seen-rallying-on-new-drugs-pricing-hopes",
+      "excerpt": "Japanese pharmaceutical stocks are emerging as one of the most promising alternatives to the faltering AI trade, as hopes for an easing of US drug-price pressure and a stronger pipeline of new treatments add to their appeal.",
+      "publishedAt": "2026-12-11T00:00:17.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "日本制药股被视为疲弱AI行情之外的潜力替代投资选项，市场预期美国药价压力缓解、新药管线增强，推动该板块吸引力上升。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Tokyo Woman’s University Targets 50% in Alternative Assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/tokyo-woman-s-university-targets-50-in-alternative-assets",
+      "excerpt": "Tokyo Woman’s Christian University plans to allocate as much as half its investment portfolio to alternative assets over the next several years, joining a push by Japanese higher learning institutions to overhaul their investment strategies as inflation and higher interest rates put pressure on fina",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "东京女子基督教大学计划未来数年将投资组合最多一半配置于另类资产，加入日本高校在通胀上升与利率走高的背景下改革投资策略的行列。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+      "excerpt": "Gold steadied — after the biggest one-day drop since September — as sticky US inflation cemented expectations for more rate hikes by the Federal Reserve.",
+      "publishedAt": "2026-12-10T23:35:47.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "美国通胀数据顽固，巩固了市场对美联储进一步加息的押注；金价在前一交易日创9月以来最大单日跌幅后企稳。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
+      "excerpt": "Peru’s central bank unexpectedly held its benchmark interest rate at 4.50% on Thursday, betting that a surge in inflation will prove temporary.",
+      "publishedAt": "2026-12-10T23:01:57.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2267,8 +2305,7 @@
       "excerpt": "Joe Thomas, NFL Hall of Famer and Hall of Fame Farms cattle rancher and co-founder, joined Bloomberg’s Romaine Bostick to discuss rising beef costs, his foray into the cattle business and catering to the premium wagyu consumer. (Source: Bloomberg)",
       "publishedAt": "2026-12-10T22:47:51.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "NFL名人堂球员、Hall of Fame Farms牧场联合创始人乔·托马斯做客彭博，谈及牛肉成本上涨、其进军养牛业的经历，以及面向高端和牛消费者的业务布局。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2277,8 +2314,7 @@
       "excerpt": "Mauricio Umansky, The Agency’s Co-Founder and CEO, says 2026 has been a difficult year for real estate, with home sales at their lowest level since 1996. After months of weak demand, he is beginning to see a floor: buyers are returning, and sellers who reduce asking prices can now find buyers. He sp",
       "publishedAt": "2026-12-10T22:43:46.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "The Agency联合创始人兼CEO乌曼斯基表示，2026年楼市艰难，美国房屋销量创1996年以来最低；需求疲软数月后市场初现筑底迹象，买家开始回流，降价卖家渐获成交。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2287,8 +2323,7 @@
       "excerpt": "Nvidia CEO Jensen Huang left Capitol Hill after testifying before the US House Intelligence Committee Thursday, where he apologized to lawmakers for his behavior and promised to tighten security procedures. (Source: Bloomberg)",
       "publishedAt": "2026-12-10T22:39:11.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "英伟达CEO黄仁勋周四在美国众议院情报委员会作证后离开国会山。他在听证会上就自身行为向议员道歉，并承诺收紧公司安全流程。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2297,8 +2332,7 @@
       "excerpt": "Risks are mounting that authorities will step in to support the yen as continued weakness in the currency and recent comments by Japanese and US officials suggests a willingness to act again, according to Kamakshya Trivedi at Goldman Sachs Group Inc.",
       "publishedAt": "2026-12-10T22:26:56.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "高盛集团的特里维迪表示，日元持续疲软，且日美官员近期言论显示有再次干预的意愿，当局出手支撑日元的干预风险正不断上升。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2307,8 +2341,7 @@
       "excerpt": "During a break at a prediction market conference in New York this week, traders in attendance were buzzing about social media posts that had just gone up, purporting to show a leaked cover photo of Time’s Person of the Year.",
       "publishedAt": "2026-12-10T22:23:13.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "本周纽约一场预测市场会议期间，社交媒体流传据称是《时代》年度人物封面的泄露照片，涉及马姆达尼的伪造封面引发交易员对预测市场遭操纵的担忧。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2326,8 +2359,7 @@
       "excerpt": "Optimum Communications Inc. is moving toward filing for Chapter 11 bankruptcy as soon as next week to restructure its more than $26 billion debt load, according to people familiar with the matter.",
       "publishedAt": "2026-12-10T21:36:23.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "知情人士称，德拉伊旗下的Optimum Communications最早可能于下周申请第11章破产保护，以重组其超过260亿美元的债务。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2362,42 +2394,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-10/50-companies-to-watch-in-2027-video",
       "excerpt": "Analysts at Bloomberg Intelligence track thousands of companies in industries ranging from mining and medicine to consulting, construction and cars. They have identified as worth watching carefully in the year ahead — for better or worse. Their analysis challenges current market expectations, identi",
       "publishedAt": "2026-12-10T21:31:47.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Nvidia’s Huang Voices Regret for ‘Poor Judgment’ on Security",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video",
-      "excerpt": "Nvidia CEO Jensen Huang apologized to US lawmakers for “poor judgment” about security in his extramarital affair with Alice Huang, a former Megaspeed International executive suspected of spying for China, and said the company would shore up its standards to prevent future lapses. In a statement rele",
-      "publishedAt": "2026-12-10T21:23:51.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Caterpillar Sinks as Nscale Pause Threatens AI Growth Story",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
-      "excerpt": "Caterpillar Inc. shares tumbled Thursday after a data center developer paused construction on a West Virginia project, raising fresh doubts about the durability of the artificial intelligence spending boom that helped propel industrial stocks to highs earlier this year.",
-      "publishedAt": "2026-12-10T16:32:16.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
-      "excerpt": "US stocks retreated Thursday as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
-      "publishedAt": "2026-12-10T08:06:57.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "AI Fears Rattle Markets, Nvidia Faces Scrutiny",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-open-interest-12-10-2026-video",
-      "excerpt": "AI funding fears rattle tech stocks as Nvidia CEO Jensen Huang faces fresh scrutiny on Capitol Hill. Plus, inflation holds steady, but the Fed’s next move remains in focus. White House National Economic Council Director Kevin Hassett says White House policies are having an impact on reducing inflati",
-      "publishedAt": "2026-12-10T21:15:57.000Z",
       "category": "finance",
       "source": "Bloomberg Markets"
     },
@@ -2583,13 +2579,42 @@
     },
     {
       "sourceId": "ft-companies",
+      "title": "Nscale board considers selling off flagship West Virginia site",
+      "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+      "excerpt": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
+      "publishedAt": "2026-12-11T00:11:40.000Z",
+      "category": "finance",
+      "source": "Financial Times",
+      "summary": "Nscale董事会考虑出售其位于西弗吉尼亚州、占地2250英亩的旗舰数据中心园区，作为公司在财务不确定性下筹集资金的备选方案之一。"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK signs clinical trial deal with weight-loss drugmaker Novo",
+      "url": "https://www.ft.com/content/f8f0dd0f-143e-4531-93c0-d6f49ef8895b?syn-25a6b1a6=1",
+      "excerpt": "Partnership is the most extensive between a pharmaceutical company and Our Future Health",
+      "publishedAt": "2026-12-11T00:01:10.000Z",
+      "category": "finance",
+      "source": "Financial Times",
+      "summary": "英国与减肥药制造商诺和诺德（Novo）达成临床试验合作协议，这是制药公司与Our Future Health之间迄今规模最大的合作。"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US regulators to scale back systemic risk designations for non-banks",
+      "url": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
+      "excerpt": "Trump administration to shift focus from individual institutions to risky practices across markets",
+      "publishedAt": "2026-12-10T23:29:57.000Z",
+      "category": "finance",
+      "source": "Financial Times",
+      "summary": "特朗普政府计划缩减对非银行金融机构的系统性风险认定，监管重心将从针对单一机构转向全市场范围内的风险行为。"
+    },
+    {
+      "sourceId": "ft-companies",
       "title": "Burnham orders Nandy to revisit funding options for BBC as backlash grows",
       "url": "https://www.ft.com/content/d73f3409-d1f0-4a12-83b3-91aa9b489863?syn-25a6b1a6=1",
       "excerpt": "Prime minister still aims to release white paper on national broadcaster’s future before Christmas",
       "publishedAt": "2026-12-10T22:25:17.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "英国首相伯纳姆在反弹声浪渐大之际，责令大臣南迪重新研究BBC的融资方案；首相仍计划在圣诞节前发布关于这家公共广播机构未来走向的白皮书。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2598,8 +2623,7 @@
       "excerpt": "Also in today’s newsletter: US and China to extend trade truce and Nvidia proposes renting its chips to foreign customers",
       "publishedAt": "2026-12-10T21:53:42.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "以色列的加迪·艾森科特赢得信任投票，将取代内塔尼亚胡出任总理。另据简报，美中拟延长贸易休战，英伟达提议向外国客户出租其芯片。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2634,15 +2658,6 @@
       "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
       "excerpt": "Securities and Exchange Commission aims to unwind restrictions on messaging apps and other communications that led to fines",
       "publishedAt": "2026-12-10T19:32:47.000Z",
-      "category": "finance",
-      "source": "Financial Times"
-    },
-    {
-      "sourceId": "ft-companies",
-      "title": "Nscale board considers selling off flagship West Virginia site",
-      "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
-      "excerpt": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
-      "publishedAt": "2026-12-10T19:29:53.000Z",
       "category": "finance",
       "source": "Financial Times"
     },
@@ -2791,22 +2806,24 @@
       "source": "Financial Times"
     },
     {
-      "sourceId": "ft-companies",
-      "title": "JPMorgan set to build giant glass pyramid for London HQ",
-      "url": "https://www.ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0?syn-25a6b1a6=1",
-      "excerpt": "New tower would dwarf Canary Wharf’s existing skyscrapers at 265 metres high",
-      "publishedAt": "2026-12-10T11:00:06.000Z",
+      "sourceId": "bbc-business",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "publishedAt": "2026-12-11T00:00:21.000Z",
       "category": "finance",
-      "source": "Financial Times"
+      "source": "BBC Business",
+      "summary": "英国竞争监管机构表示，在零售商较少、竞争不足的加油站\"黑点\"地区，司机每升汽油最多被多收12便士，价格高于竞争充分区域。"
     },
     {
-      "sourceId": "ft-companies",
-      "title": "US prosecutors lay out case against soldier who bet on Maduro raid",
-      "url": "https://www.ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622?syn-25a6b1a6=1",
-      "excerpt": "Special forces operative’s $400,000 Polymarket windfall puts insider trading rules for prediction markets to the test",
-      "publishedAt": "2026-12-10T11:00:06.000Z",
+      "sourceId": "bbc-business",
+      "title": "Should you always go to work socials?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "publishedAt": "2026-12-11T00:01:36.000Z",
       "category": "finance",
-      "source": "Financial Times"
+      "source": "BBC Business",
+      "summary": "从非正式聚餐、酒局到公司圣诞聚会，员工是否应一律参加职场社交活动引发讨论，与同事在工余时间相处的利弊各界观点不一。"
     },
     {
       "sourceId": "bbc-business",
@@ -2837,6 +2854,16 @@
     },
     {
       "sourceId": "bbc-business",
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "publishedAt": "2026-12-11T00:02:31.000Z",
+      "category": "finance",
+      "source": "BBC Business",
+      "summary": "随着消费者希望留存包装或在社交媒体上展示，商品包装设计日益精致，包装正逐渐成为收藏品，商家也投入更多设计资源迎合这一趋势。"
+    },
+    {
+      "sourceId": "bbc-business",
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
@@ -2850,15 +2877,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
       "excerpt": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
       "publishedAt": "2026-12-10T13:26:22.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-      "publishedAt": "2026-12-10T00:00:10.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3026,19 +3044,10 @@
     },
     {
       "sourceId": "bbc-business",
-      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-      "publishedAt": "2026-12-08T15:47:05.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "publishedAt": "2026-12-08T17:47:05.000Z",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "publishedAt": "2026-12-10T00:00:10.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3066,15 +3075,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
       "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
       "publishedAt": "2026-12-03T00:08:05.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "Could hackers take control of your car?",
-      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "publishedAt": "2026-12-02T00:49:42.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3353,9 +3353,10 @@
       "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "excerpt": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-      "publishedAt": "2026-12-10T23:23:00.000Z",
+      "publishedAt": "2026-12-11T00:11:25.000Z",
       "category": "politics",
-      "source": "BBC World"
+      "source": "BBC World",
+      "summary": "以色列前军方总参谋长加迪·埃森科特赢得议会信任投票，取代任职时间最长的总理内塔尼亚胡，并誓言「改变国家路线」。"
     },
     {
       "sourceId": "bbc-world",
@@ -3755,12 +3756,23 @@
     },
     {
       "sourceId": "guardian-world",
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "excerpt": "‘All of these attacks are coming at the same time but they’re not necessarily coming from the same place,’ treasurer says of incidents spreading across Australia Get our breaking news email, free app or daily news podcast Woolworths’ website remains offline as the company continues to investigate a ",
+      "publishedAt": "2026-12-10T23:56:09.000Z",
+      "category": "politics",
+      "source": "The Guardian",
+      "summary": "澳大利亚总检察长部门遭网络攻击，连锁超市伍尔沃斯网站仍无法访问，财政部长称多起攻击同时发生但未必来自同一来源。"
+    },
+    {
+      "sourceId": "guardian-world",
       "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
       "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
       "excerpt": "Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily political email, free app or daily news podcast Jim Chalmers will delay infrastructure and defence spending ",
       "publishedAt": "2026-12-10T23:25:37.000Z",
       "category": "politics",
-      "source": "The Guardian"
+      "source": "The Guardian",
+      "summary": "澳大利亚财政部长查默斯公布年中预算更新，削减基础设施、国家残障保险计划和家庭电池补贴等项目，合计节省130亿澳元，并称抑制通胀是首要任务。"
     },
     {
       "sourceId": "guardian-world",
@@ -3786,15 +3798,6 @@
       "url": "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties",
       "excerpt": "Court moves to drop a claim by John Hancock and Bianca Rinehart on Hope Downs, ending a long-running battle with Australia’s richest woman Get our breaking news email, free app or daily news podcast A court has moved to drop a claim by Gina Rinehart’s children to part of her iron ore royalties in a ",
       "publishedAt": "2026-12-10T11:34:51.000Z",
-      "category": "politics",
-      "source": "The Guardian"
-    },
-    {
-      "sourceId": "guardian-world",
-      "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
-      "excerpt": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Myefo 2026 live updates Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings Get our breaking news email, free app or dail",
-      "publishedAt": "2026-12-10T11:30:26.000Z",
       "category": "politics",
       "source": "The Guardian"
     },
@@ -3848,9 +3851,10 @@
       "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "excerpt": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’",
-      "publishedAt": "2026-12-10T23:40:34.000Z",
+      "publishedAt": "2026-12-11T00:29:18.000Z",
       "category": "politics",
-      "source": "The Guardian"
+      "source": "The Guardian",
+      "summary": "以色列议会信任投票后，加迪·埃森科特宣誓就任总理，终结内塔尼亚胡任期，美国、法国、英国、欧盟和乌克兰等领导人表示祝贺。"
     },
     {
       "sourceId": "guardian-world",
@@ -3893,9 +3897,10 @@
       "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
       "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
       "excerpt": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
-      "publishedAt": "2026-12-10T23:54:29.000Z",
+      "publishedAt": "2026-12-11T00:09:43.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "中右翼前以军总参谋长加迪·埃森科特组建少数派政府，在里程碑式议会投票中推翻内塔尼亚胡，出任以色列新总理。"
     },
     {
       "sourceId": "nyt-world",
@@ -3913,7 +3918,8 @@
       "excerpt": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
       "publishedAt": "2026-12-10T23:40:01.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "哥伦比亚帕斯托和卡塔通博地区发生两起无人机爆炸袭击，廉价爆炸无人机正从农村战场延伸，日益威胁城镇平民安全。"
     },
     {
       "sourceId": "nyt-world",
@@ -3947,9 +3953,10 @@
       "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
       "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
       "excerpt": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-      "publishedAt": "2026-12-10T12:35:38.000Z",
+      "publishedAt": "2026-12-11T00:11:36.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "据其妻子称，旅美地震学家陈有林（音译）在特朗普与习近平会晤前于中国受到秘密审判，支持者敦促特朗普下周会晤时要求中方放人。"
     },
     {
       "sourceId": "nyt-world",
@@ -4016,12 +4023,23 @@
     },
     {
       "sourceId": "nyt-world",
+      "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+      "excerpt": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
+      "publishedAt": "2026-12-10T23:54:27.000Z",
+      "category": "politics",
+      "source": "NYT World",
+      "summary": "内塔尼亚胡下台后，加沙地带和约旦河西岸的巴勒斯坦居民对以色列新政府作出反应，希望新总理埃森科特能改善其恶劣处境。"
+    },
+    {
+      "sourceId": "nyt-world",
       "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
       "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
       "excerpt": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
-      "publishedAt": "2026-12-10T23:43:03.000Z",
+      "publishedAt": "2026-12-10T23:43:04.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "梅根·马克尔之父老托马斯·马克尔被控持有未成年人底片等儿童性虐待材料，上月遭起诉，庭审中表示不认罪。"
     },
     {
       "sourceId": "nyt-world",
@@ -4048,7 +4066,8 @@
       "excerpt": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
       "publishedAt": "2026-12-10T23:36:17.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "以色列中右翼反对派领导人埃森科特通过组建联合政府，阻止内塔尼亚胡极右翼政府再度执政，出任总理并誓言终结「撕裂与分裂」的篇章。"
     },
     {
       "sourceId": "nyt-world",
@@ -4146,15 +4165,6 @@
       "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
       "excerpt": "",
       "publishedAt": "2026-12-10T22:37:43.000Z",
-      "category": "politics",
-      "source": "NYT World"
-    },
-    {
-      "sourceId": "nyt-world",
-      "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
-      "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-      "excerpt": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
-      "publishedAt": "2026-12-10T19:44:30.000Z",
       "category": "politics",
       "source": "NYT World"
     },
@@ -4520,12 +4530,43 @@
     },
     {
       "sourceId": "aljazeera",
+      "title": "Kenya’s femicide crisis: When home is no longer safe",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+      "excerpt": "Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.",
+      "publishedAt": "2026-12-11T00:05:14.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "肯尼亚杀害女性问题严重，活动人士称尽管已有法律改革，但保护与司法体系仍存漏洞，使女性在家中亦面临风险。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+      "excerpt": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "伊朗与美国的战争已持续九个月，能源短缺状况加剧，德黑兰宣布关闭部分学校和大学以节约能源消耗。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Raging floods deluge parts of northeast Afghanistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+      "excerpt": "Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.",
+      "publishedAt": "2026-12-10T23:47:20.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "阿富汗东北部巴达赫尚省遭遇凶猛洪水袭击，当地多家媒体发布的视频显示洪水淹没部分地区，造成严重破坏。"
+    },
+    {
+      "sourceId": "aljazeera",
       "title": "Trump awarded honorary FBI agent title despite felony convictions",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
       "excerpt": "US President Donald Trump was named an honorary FBI special agent during a FBI graduation ceremony.",
       "publishedAt": "2026-12-10T23:39:32.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
+      "source": "Al Jazeera",
+      "summary": "美国总统特朗普在联邦调查局毕业典礼上被授予荣誉特别特工头衔，尽管其此前已有重罪定罪记录，授衔仪式仍如期举行。"
     },
     {
       "sourceId": "aljazeera",
@@ -4534,7 +4575,8 @@
       "excerpt": "Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.",
       "publishedAt": "2026-12-10T23:07:06.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
+      "source": "Al Jazeera",
+      "summary": "巴西成为首个在中国发行「熊猫债」的拉丁美洲国家，以深化与中国的经济合作，此举对美元国际地位的影响受到关注。"
     },
     {
       "sourceId": "aljazeera",
@@ -4713,33 +4755,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
       "excerpt": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
       "publishedAt": "2026-12-10T18:20:23.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "What happens if the UN is left without a leader?",
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader?traffic_source=rss",
-      "excerpt": "The deadlock over the next secretary-general risks turning a leadership vacuum into a source of political leverage.",
-      "publishedAt": "2026-12-10T18:15:28.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
-      "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
-      "excerpt": "The US president's largely symbolic executive order includes a host of measures aimed at addressing violent offences.",
-      "publishedAt": "2026-12-10T18:11:34.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
-      "excerpt": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
-      "publishedAt": "2026-12-10T17:09:07.000Z",
       "category": "politics",
       "source": "Al Jazeera"
     },
