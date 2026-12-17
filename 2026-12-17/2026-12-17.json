@@ -1,149 +1,141 @@
 {
-  "hero_headline": "AI 双线推进：Gemini 实时对话升级，Fed 高官警示 AI 金融风险",
-  "daily_overview": "技术领域，Google 发布 Gemini Live 与 Duplex 新模型推动自然对话边界，OpenAI 开源插件仓库引发关注，MIT 研究指出机器人流量已主导互联网。财经方面，美联储监管副主席警告 AI 热潮下的数据融资不透明威胁金融稳定，英国周四利率决议结果难料，黄金在美元走强回调后获逢低买盘支撑，同时有研究者用 OpenAI 模型探讨椭圆曲线加密的理论攻击面。时政方面，泽连斯基表态愿以卸任换取停战，澳大利亚遭遇波及逾三十家机构的网络攻击，古巴在美方施压下赦免逾七百名囚犯。",
+  "hero_headline": "泽连斯基称愿卸任换停战 美联储警示AI金融风险",
+  "daily_overview": "科技方面，OpenAI在GitHub公开发布插件仓库引发关注，MIT科技评论数据显示机器人流量已主导互联网，离线与流式视频理解模型TileStream也登上热榜。财经方面，美联储监管副主席警告AI热潮下数据中心融资不透明或威胁金融稳定，Anthropic为数据中心伙伴TeraWulf承担50亿美元债券更高利息成本，澳大利亚失业率意外下降。时政方面，泽连斯基表示愿以卸任换取俄乌停战，特朗普称相信普京想达成协议，古巴在大美施压下赦免逾700名囚犯，中美元首会晤后台湾问题话语权引发讨论。",
   "tech_briefs": [
     {
-      "title": "Google 发布 Gemini Live 1 与 Duplex 1 对话模型",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "DeepMind Blog",
-      "summary": "Google DeepMind 推出 Gemini Live 1 与 Gemini Live Duplex 1 两款模型，聚焦更自然的实时语音对话与电话式交互能力，推进自然对话前沿。",
-      "importance": 9
-    },
-    {
-      "title": "OpenAI 公开 plugins 插件仓库",
+      "title": "OpenAI在GitHub公开plugins插件仓库",
       "url": "https://github.com/openai/plugins",
       "source": "GitHub Trending",
-      "summary": "OpenAI 在 GitHub 上线官方 plugins 仓库并登上 Trending。该项目为开发者提供插件开发规范与示例，或将成为其生态中扩展模型能力（接入外部工具与数据）的标准入口，值得开发者关注。",
+      "summary": "OpenAI将官方插件仓库openai/plugins发布至GitHub并登上趋势榜。该仓库为开发者提供构建ChatGPT等产品的插件规范与示例，被视为官方插件生态的落地信号，值得关注其接口设计对Agent生态的影响。",
       "importance": 8
     },
     {
-      "title": "MIT 科技评论：数据证实机器人已主导互联网流量",
+      "title": "研究显示机器人流量已主导互联网",
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "source": "MIT Tech Review AI",
-      "summary": "MIT 科技评论报道称，数据显示自动化机器人流量已超过人类，互联网活动空前繁忙但真实人际互动占比下降，引发对网络生态真实性的担忧。",
-      "importance": 8
+      "summary": "MIT科技评论报道称，数据显示机器人流量已超过人类，成为互联网的主要访问来源。文章分析了AI爬虫与自动化代理对网站运营、内容生态和统计数据可信度带来的深远影响。",
+      "importance": 7
     },
     {
-      "title": "TileStream 提出编解码引导的流式视频理解模型",
+      "title": "TileStream提出编解码器引导的视频理解模型",
       "url": "https://huggingface.co/papers/2612.24502",
       "source": "HuggingFace Trending Papers",
-      "summary": "TileStream 是一种编解码器引导的全模态模型，针对离线与流式视频理解中时间覆盖与算力开销难以兼顾的问题，避免逐帧密集计算，实现长视频的实时交互式理解。",
+      "summary": "TileStream是一种编解码器引导的全模态模型，同时支持离线视频理解与流式交互。它通过减少密集帧处理来解决长视频时间覆盖与实时响应难以兼顾的问题，对视频助手与实时监控等场景有应用价值。",
       "importance": 6
     },
     {
-      "title": "德国电信借助 OpenAI 模型打造实时翻译客服",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI News",
-      "summary": "OpenAI 客户案例显示，德国电信将 OpenAI 模型与 Codex 结合，在电话客服中嵌入实时 AI 翻译，把跨语言通话转化为顺畅沟通，是大型电信企业规模化应用 AI 的样本。",
+      "title": "rusty-teams：原生高速Teams聊天客户端",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "source": "GitHub Trending",
+      "summary": "rusty-teams是一个用Rust编写的原生Microsoft Teams聊天客户端，登上GitHub趋势榜。它以轻量、快速为卖点，解决官方Teams客户端资源占用高、启动慢的问题，适合追求性能的用户尝鲜。",
       "importance": 5
     }
   ],
   "finance_briefs": [
     {
-      "title": "美联储高官警告 AI 热潮威胁金融稳定",
+      "title": "美联储高官警告AI热潮威胁金融稳定",
       "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "summary": "美联储负责监管的副主席表示，支撑数据中心建设的融资日益不透明，AI 投资热潮可能对金融稳定构成威胁，引发市场对 AI 相关信贷风险的关注。",
-      "importance": 9
-    },
-    {
-      "title": "英国央行利率决议在即 加息与否仍存悬念",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "summary": "多数分析师预计英国央行周四将把利率从 4% 上调至 4.25%，但投票结果仍存不确定性，市场密切关注货币政策走向。",
+      "summary": "美联储负责监管的副主席表示，AI热潮背后支撑数据中心建设的融资日益不透明，可能对金融稳定构成威胁，呼吁关注相关信贷风险与估值泡沫问题。",
       "importance": 8
     },
     {
-      "title": "金价在美元走强回调后获逢低买盘支撑",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
-      "source": "Bloomberg Markets",
-      "summary": "受美元走强及美联储加息预期影响金价此前下跌，随后逢低买盘入场推动金价小幅回升，市场情绪趋于谨慎。",
+      "title": "Anthropic为伙伴50亿美元债券承担更高利息",
+      "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "summary": "Anthropic的数据中心合作伙伴TeraWulf发行50亿美元债券，借贷成本高企。据FT报道，Anthropic将通过债券存续期内的额外付款覆盖更高利息，反映AI算力扩张背后的融资压力。",
       "importance": 7
     },
     {
-      "title": "研究者用 OpenAI 新模型探索椭圆曲线加密攻击面",
-      "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "summary": "一名中国研究者称利用 OpenAI 新模型找到针对椭圆曲线加密的理论性攻击思路，该加密广泛支撑现行网络安全体系，尚属理论层面但引发安全界关注。",
-      "importance": 8
+      "title": "澳大利亚失业率在加息后意外下降",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes",
+      "source": "Bloomberg Markets",
+      "summary": "彭博报道，澳大利亚11月失业率意外下降，显示在连续加息后劳动力市场仍具韧性。数据或影响市场对澳央行后续利率路径的预期。",
+      "importance": 7
     },
     {
-      "title": "经济学人：管控行为抑制中国消费支出",
+      "title": "经济学人：整顿消费娱乐拖累中国居民支出",
       "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
       "source": "The Economist Finance",
-      "summary": "《经济学人》刊文称，对部分消费娱乐领域的监管收紧对中国居民消费支出形成抑制，对内需恢复构成压力。",
-      "importance": 7
+      "summary": "经济学人刊文称，针对部分消费娱乐领域的整顿措施正在抑制中国居民消费支出，分析其对内需复苏和宏观经济的潜在拖累，观点供参考。",
+      "importance": 6
+    },
+    {
+      "title": "Nidec上调盈利指引 股价上涨",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
+      "source": "Bloomberg Markets",
+      "summary": "日本电产（Nidec）在未经审计师签署意见的情况下上调全年利润指引，上半财年业绩强劲，股价应声上涨，但审计缺位仍引发治理层面的关注。",
+      "importance": 6
     }
   ],
   "politics_briefs": [
     {
-      "title": "泽连斯基称愿卸任换停战 特朗普称普京想达成协议",
+      "title": "泽连斯基称愿卸任换停战 特朗普回应",
       "url": "https://www.dw.com/zh/泽连斯基称愿卸任换停战-特朗普相信普京想要达成协议/a-80243450?maca=chi-rss-chi-all-1127-rdf",
       "source": "DW 中文",
-      "summary": "泽连斯基 12 月 15 日接受路透社采访时表示，若俄罗斯愿意结束战争，他愿意卸任且不再寻求连任；特朗普回应称「他就应该这么做」，并表示相信普京想要达成协议。（多家报道）",
+      "summary": "泽连斯基12月15日接受路透社采访时表示，若俄罗斯愿意结束战争，他愿意卸任且不再寻求连任。特朗普在G20峰会后的记者会上回应称「他就应该这么做」，并表示相信普京想达成协议。",
       "importance": 9
     },
     {
-      "title": "澳大利亚遭遇大规模网络攻击 波及逾三十家机构",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "source": "The Guardian",
-      "summary": "一波网络攻击波及澳大利亚超过三十家组织，含政府部门与大型企业。政府建议民众照常消费，Woolworths 首席执行官预计在线购物将早于复活节恢复。",
+      "title": "中美元首会晤后 北京代述美方台湾立场",
+      "url": "https://thediplomat.com/2026/12/after-china-us-summit-beijing-speaks-for-trump-on-taiwan/",
+      "source": "The Diplomat",
+      "summary": "外交学人刊文分析，中美元首会晤后华盛顿对台湾议题保持沉默，使美国「战略模糊」政策的话语权部分让渡给北京，北京正更主动地定义和转述美方立场。",
       "importance": 8
     },
     {
-      "title": "古巴宣布赦免逾七百名囚犯",
+      "title": "古巴在美国施压下赦免逾700名囚犯",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
       "source": "NPR World",
-      "summary": "古巴政府宣布赦免逾七百名囚犯，其中包括政治拘押人员，为近年罕见的大规模宽赦，时值美国特朗普政府加大对古施压之际。",
+      "summary": "NPR报道，古巴政府宣布赦免超过700名囚犯，其中包括政治在押人员，是近年罕见的宽大举措。此举发生在美国加大施压的背景下，外界关注其与双边关系的关联。",
       "importance": 7
     }
   ],
-  "editor_note": "AI 技术迭代与金融稳定性担忧同日浮现，加密安全与网络攻击亦敲响警钟，风险与机遇并行。",
+  "editor_note": "AI算力融资风险进入监管视野，地缘冲突出现停战信号，消费与就业数据分化，多重变量叠加，建议持续关注后续政策落地。",
   "keywords": [
-    "Gemini Live",
-    "美联储",
-    "金融稳定",
+    "OpenAI插件",
+    "AI金融稳定",
     "泽连斯基",
-    "澳大利亚网络攻击",
-    "黄金价格",
-    "OpenAI 插件",
-    "椭圆曲线加密"
+    "俄乌停战",
+    "古巴赦免",
+    "澳大利亚失业率",
+    "TileStream"
   ],
   "trading": {
-    "market_overview": "整体技术面呈现避险与分化并存格局。美股方面，SPY 虽近 1 日反弹 1.1%，但价格（696.15）仍低于 SMA20（718.06）与 SMA50（744.09），RSI14 仅 36.1，MACD 处于死叉状态；QQQ 触发 SMA50 下穿 SMA200 的死叉并呈空头排列，NVDA、GOOGL 同样空头排列，仅 META 保持多头排列与 MACD 红柱，AAPL、MSFT 的 RSI 分别降至 32.4 与 27.8（超卖），显示大盘反弹属于超卖修复性质。加密市场持续走弱：加密总市值 1.66 万亿美元、24 小时缩水 3.42%，恐慌贪婪指数仅 8（极度恐慌），BTC 距 52 周高点 -55.09% 但 RSI 27.3 超卖且 MACD 出现金叉，ETH 与 SOL 同处超卖、空头排列。中概股普遍位于长期均线下方，BABA、0700.HK 接近 52 周低位，仅 PDD 在均线纠缠中相对平稳。商品与外汇方面，黄金与 WTI 原油均呈空头排列，WTI 单日反弹 3.56% 未改死叉结构；美元指数 DXY 逼近 52 周高、RSI 75.2 超买；VIX 近 5 日升 14.66%，宏观避险情绪仍在。",
+    "market_overview": "整体技术面呈现空头格局下的分化修复。美股方面，SPY 收于 696.15（+1.1%）但仍低于 SMA20（718.06）与 SMA50（744.09），RSI14 仅 36.1，MACD（-12.53）位于信号线下方；QQQ 出现 SMA50 下穿 SMA200 的死叉且维持空头排列，MSNFT 等权重股中 Microsoft RSI14 已达 27.8 进入超卖区，短线反弹（NVDA +3.41%、META +3.07%）与中期下行趋势并存。加密市场情绪极端恶化，恐慌贪婪指数仅 8（极度恐慌），总市值 1.67T 美元 24 小时缩水 2.73%，BTC 主导率 53.3%、ETH 占比 10%；BTC-USD 44345 已跌破全部均线、RSI14=28 超卖，但 MACD 柱出现金叉迹象，呈现空头排列下的超卖背离修复信号。中概股普遍走弱，阿里巴巴距 52 周低仅 2.42%、腾讯距低点 2.82%，均处空头排列；拼多多 RSI14=52.3 相对抗跌。商品外汇方面，黄金 RSI14=41.7 且空头排列，WTI 距 52 周低 42.59% 并出现均线死叉，美元指数 DXY 106.55 触发 MACD 金叉、RSI14=75 超买且逼近 52 周高，美元强势对风险资产构成压力；VIX 单日 -6.42% 回落但 5 日 +14.66% 显示波动率仍处高位。",
     "watchlist": [
       {
         "symbol": "META",
         "display_name": "Meta (META)",
         "stance": "偏上行",
-        "rationale": "META 报 677.91 美元，近 1 日涨 3.07%、近 5 日涨 4.11%，价格同时站上 SMA20（633.72）、SMA50（650.22）与 SMA200（627.62），呈多头排列；RSI14 为 58.5 处于中性偏强区间，MACD（8.95）高于信号线（3.01）且红柱为正，趋势标记为 bullish，是本期少数技术面全面偏多的标的。"
+        "rationale": "Meta 是美股七巨头中唯一保持多头排列的标的：收于 677.91，站上 SMA20（633.72）、SMA50（650.22）与 SMA200（627.62），RSI14=58.5 处于正常偏强区间，MACD（8.95）高于信号线（3.01）且柱体为正扩张，近 5 日 +4.11%、单日 +3.07%，技术结构明显强于同板块。"
       },
       {
         "symbol": "DX-Y.NYB",
         "display_name": "美元指数 (DX-Y.NYB)",
         "stance": "偏上行",
-        "rationale": "美元指数报 106.59，距 52 周高点仅 -0.06%，近 5 日涨 1.85%；价格位于 SMA20（104.74）、SMA50（103.22）、SMA200（100.63）之上，多头排列，MACD 金叉（0.8331 > 0.7338）；但 RSI14 已达 75.2 进入超买区，短线动量强劲但存在技术性回落风险，整体 setup 偏上行。"
-      },
-      {
-        "symbol": "MSFT",
-        "display_name": "微软 (MSFT)",
-        "stance": "偏下行",
-        "rationale": "微软报 422.29 美元，近 5 日跌 7.77%，距 52 周高点 -24.48%；价格深位于 SMA20（468.32）与 SMA50（505.05）之下，RSI14 仅 27.8 触发超卖信号，MACD（-22.49）明显低于信号线（-17.97）且绿柱扩张，下行动量未衰竭，技术状态偏下行，超卖仅提示可能的短线修复。"
+        "rationale": "美元指数收于 106.55，单日 +0.79%、5 日 +1.82%，价格位于 SMA20（104.73）、SMA50（103.22）、SMA200（100.63）之上呈多头排列，MACD（0.8305）金叉且高于信号线，RSI14=75 已进入超买区并接近 52 周高，上行动量强劲但短期存在超买回调风险，技术状态明确偏上行。"
       },
       {
         "symbol": "BTC-USD",
         "display_name": "比特币 (BTC-USD)",
         "stance": "中性",
-        "rationale": "比特币报 43945.47 美元，近 5 日跌 6.36%，距 52 周高点 -55.09%，价格低于三线均线呈空头排列，RSI14 为 27.3 超卖；但 MACD（-5020.04）已上穿信号线（-5191.17）形成金叉，恐慌贪婪指数仅 8（极度恐慌）。下行趋势与超卖金叉信号相互矛盾，技术面中性偏博弈。"
+        "rationale": "BTC 收于 44345，距 52 周高 -54.69%，跌破 SMA20/50/200 全部均线（空头排列），RSI14=28 超卖；但 MACD（-4988）已上穿信号线（-5184）形成金叉，恐慌贪婪指数 8 显示情绪极度恐慌。空头趋势与超卖反弹信号并存，方向信号相互矛盾，技术面属中性偏修复状态。"
       },
       {
-        "symbol": "PDD",
-        "display_name": "拼多多 (PDD)",
-        "stance": "中性",
-        "rationale": "拼多多报 86.53 美元，价格 86.53 与 SMA20（86.72）、SMA200（87.88）几乎重合，但略高于 SMA50（82.68）；RSI14 为 52.3 居中性区间，MACD（1.5786）小幅低于信号线（1.7847）刚触发死叉。多空均线交织、动量指标贴近零轴，方向性信号不明确，技术状态中性。"
+        "symbol": "MSFT",
+        "display_name": "微软 (MSFT)",
+        "stance": "偏下行",
+        "rationale": "微软收于 422.29，5 日 -7.77%，距 52 周高 -24.48%，价格远低于 SMA20（468.32）、SMA50（505.05）与 SMA200（449.02），MACD（-22.49）深度位于信号线（-17.97）下方且绿柱扩张，RSI14=27.8 为 21 个标的中最低、进入超卖区。趋势与动量指标共振走弱，技术状态偏下行，超卖仅提示短线修复可能。"
+      },
+      {
+        "symbol": "NVDA",
+        "display_name": "英伟达 (NVDA)",
+        "stance": "偏下行",
+        "rationale": "英伟达收于 123.28，虽然单日反弹 +3.41%，但 5 日仍 -7.18%、距 52 周高 -49.34%，价格位于 SMA20（140.29）、SMA50（177.92）、SMA200（199.37）之下呈空头排列，MACD（-15.28）仍在信号线（-15.11）下方，RSI14=33 处于弱势区。反弹未改变中期下行结构，技术状态偏下行。"
       }
     ],
-    "risk_caveat": "本报告仅基于公开行情数据对技术指标状态进行客观描述，仅供技术指标解读参考，不构成任何投资建议或买卖依据。指标读数反映的是历史价格信息，过去走势不代表未来表现，请读者独立判断并自担风险。",
+    "risk_caveat": "本报告仅为基于公开行情的技术指标客观解读，不构成任何投资建议或买卖预测。所有金叉、超卖、背离等信号均为历史数据的统计描述，过去走势不代表未来表现。指标可能失效或滞后，仅供技术指标解读参考，请自行判断并承担风险。",
     "tickers": [
       {
         "symbol": "SPY",
@@ -383,18 +375,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 43945.47,
-        "pct1Day": -0.6531671436033426,
-        "pct5Day": -6.360424011798043,
-        "pct52WeekHigh": -55.093806904923945,
-        "pct52WeekLow": 7.5409780703911755,
-        "sma20": 50635.5736328125,
-        "sma50": 62190.86203125,
-        "sma200": 69268.1969140625,
-        "rsi14": 27.273684461960542,
-        "macd": -5020.041349664745,
-        "macdSignal": -5191.171349707598,
-        "macdHistogram": 171.13000004285277,
+        "currentPrice": 44345.27,
+        "pct1Day": 0.25065442835815754,
+        "pct5Day": -5.508524999679552,
+        "pct52WeekHigh": -54.68526659350137,
+        "pct52WeekLow": 8.519347013368504,
+        "sma20": 50655.563671875,
+        "sma50": 62198.858046875,
+        "sma200": 69270.19591796875,
+        "rsi14": 28.02849979146167,
+        "macd": -4988.148409849928,
+        "macdSignal": -5184.792761744635,
+        "macdHistogram": 196.64435189470714,
         "trend": "bearish",
         "rsiState": "oversold",
         "signals": [
@@ -419,25 +411,21 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 1356.69,
-        "pct1Day": -1.6595629577188458,
-        "pct5Day": -6.34651287524263,
-        "pct52WeekHigh": -60.07266493043625,
-        "pct52WeekLow": 8.925423149926155,
-        "sma20": 1501.9053833007813,
-        "sma50": 1798.5872583007813,
-        "sma200": 2046.3074584960937,
-        "rsi14": 29.546847469492107,
-        "macd": -115.37769090527308,
-        "macdSignal": -123.85660736627196,
-        "macdHistogram": 8.478916460998875,
+        "currentPrice": 1368.86,
+        "pct1Day": -0.777413668784346,
+        "pct5Day": -5.506407222287067,
+        "pct52WeekHigh": -59.71450229357994,
+        "pct52WeekLow": 9.902523592720444,
+        "sma20": 1502.5138854980469,
+        "sma50": 1798.8306591796875,
+        "sma200": 2046.3683087158204,
+        "rsi14": 30.20410847599149,
+        "macd": -114.40686118883787,
+        "macdSignal": -123.66244142298493,
+        "macdHistogram": 9.255580234147061,
         "trend": "bearish",
-        "rsiState": "oversold",
+        "rsiState": "normal",
         "signals": [
-          {
-            "type": "rsi-oversold",
-            "label": "RSI 超卖"
-          },
           {
             "type": "below-sma50-sma200",
             "label": "空头排列"
@@ -450,18 +438,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 54.07,
-        "pct1Day": -1.4552081613328105,
-        "pct5Day": -5.593221634958464,
-        "pct52WeekHigh": -63.51945808819561,
-        "pct52WeekLow": 1.392415839794354,
-        "sma20": 62.43032569885254,
-        "sma50": 74.18611663818359,
-        "sma200": 85.47437522888184,
-        "rsi14": 27.925613642549862,
-        "macd": -5.650551332835171,
-        "macdSignal": -5.67559097398612,
-        "macdHistogram": 0.02503964115094881,
+        "currentPrice": 54.39,
+        "pct1Day": -0.8719950415182455,
+        "pct5Day": -5.034498330412259,
+        "pct52WeekHigh": -63.30355697090732,
+        "pct52WeekLow": 1.9924819220716654,
+        "sma20": 62.44632568359375,
+        "sma50": 74.19251663208007,
+        "sma200": 85.47597522735596,
+        "rsi14": 28.28047591367981,
+        "macd": -5.625024291652608,
+        "macdSignal": -5.6704855657496065,
+        "macdHistogram": 0.04546127409699885,
         "trend": "bearish",
         "rsiState": "oversold",
         "signals": [
@@ -607,18 +595,18 @@
         "group": "commodity-fx",
         "currency": "USD",
         "exchangeName": "CMX",
-        "currentPrice": 3679.3,
-        "pct1Day": -1.5729941981253222,
-        "pct5Day": -3.222159168152057,
-        "pct52WeekHigh": -34.135906340625105,
-        "pct52WeekLow": 7.418544902487458,
-        "sma20": 3691.9450073242188,
-        "sma50": 3912.0239990234377,
-        "sma200": 4325.747998046875,
-        "rsi14": 41.59334451460985,
-        "macd": -49.93618767335511,
-        "macdSignal": -64.64036473005952,
-        "macdHistogram": 14.70417705670441,
+        "currentPrice": 3681,
+        "pct1Day": -1.5275165502403525,
+        "pct5Day": -3.177443507723681,
+        "pct52WeekHigh": -34.10547420428914,
+        "pct52WeekLow": 7.46817704075675,
+        "sma20": 3692.0300048828126,
+        "sma50": 3912.057998046875,
+        "sma200": 4325.756497802734,
+        "rsi14": 41.69902078332411,
+        "macd": -49.80057903286388,
+        "macdSignal": -64.61324300196127,
+        "macdHistogram": 14.812663969097386,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -634,18 +622,18 @@
         "group": "commodity-fx",
         "currency": "USD",
         "exchangeName": "NYM",
-        "currentPrice": 78.79,
-        "pct1Day": 3.5620374654606533,
-        "pct5Day": -3.9263529476338426,
-        "pct52WeekHigh": -34.05590893873451,
-        "pct52WeekLow": 42.73550724637681,
-        "sma20": 82.00650062561036,
-        "sma50": 89.60940017700196,
-        "sma200": 89.65190017700195,
-        "rsi14": 39.05279866511423,
-        "macd": -3.049954887291193,
-        "macdSignal": -2.8037133292866816,
-        "macdHistogram": -0.24624155800451142,
+        "currentPrice": 78.71,
+        "pct1Day": 3.456884996908322,
+        "pct5Day": -4.023902024473423,
+        "pct52WeekHigh": -34.12286575159023,
+        "pct52WeekLow": 42.59057971014491,
+        "sma20": 82.00250053405762,
+        "sma50": 89.60780014038086,
+        "sma200": 89.65150016784668,
+        "rsi14": 38.8516553442712,
+        "macd": -3.056336799739995,
+        "macdSignal": -2.804989711776442,
+        "macdHistogram": -0.2513470879635529,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -762,18 +750,18 @@
         "group": "macro",
         "currency": "USD",
         "exchangeName": "NYB",
-        "currentPrice": 106.586,
-        "pct1Day": 0.8191437469708287,
-        "pct5Day": 1.8499746257933296,
-        "pct52WeekHigh": -0.060009376465079374,
-        "pct52WeekLow": 11.549973835688125,
-        "sma20": 104.73529968261718,
-        "sma50": 103.22272033691407,
-        "sma200": 100.6313302230835,
-        "rsi14": 75.22125079538529,
-        "macd": 0.8330678141621775,
-        "macdSignal": 0.7338422795523878,
-        "macdHistogram": 0.09922553460978967,
+        "currentPrice": 106.554,
+        "pct1Day": 0.7888751131924461,
+        "pct5Day": 1.8193965087045467,
+        "pct52WeekHigh": 0,
+        "pct52WeekLow": 11.516483516483522,
+        "sma20": 104.73369979858398,
+        "sma50": 103.22208038330078,
+        "sma200": 100.63117023468017,
+        "rsi14": 75.04954997716197,
+        "macd": 0.8305152926277088,
+        "macdSignal": 0.7333317752454941,
+        "macdHistogram": 0.09718351738221476,
         "trend": "bullish",
         "rsiState": "overbought",
         "signals": [
@@ -804,13 +792,13 @@
       "timestamp": "2026-12-17T00:00:00.000Z"
     },
     "crypto_global": {
-      "totalMarketCapUsd": 1662730397311.3645,
-      "total24hVolumeUsd": 71604245026.80789,
-      "marketCapChangePct24h": -3.424036677080248,
-      "btcDominance": 53.167953576865415,
-      "ethDominance": 9.982243541141996,
+      "totalMarketCapUsd": 1674904070207.251,
+      "total24hVolumeUsd": 72247442577.11757,
+      "marketCapChangePct24h": -2.730900959141124,
+      "btcDominance": 53.32570250523651,
+      "ethDominance": 9.999893992976057,
       "activeCryptocurrencies": 20780
     },
-    "generated_at": "2026-12-17T00:09:44.059Z"
+    "generated_at": "2026-12-17T00:55:33.566Z"
   }
 }
